@@ -22,6 +22,6 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 
 0; 1; 2024-01-16; product backlogin suunnittelua
 
-0; 2; 2024-01-15; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
+0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
 
 
