@@ -17,6 +17,11 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 015263036
 
 0; 3.5; 2024-01-15; alkutapaaminen
+
 0; 2; 2024-01-16; alku konfigurointia
+
 0; 1; 2024-01-16; product backlogin suunnittelua
+
 0; 2; 2024-01-15; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
+
+
