@@ -7,4 +7,4 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 
 ### Eero
 
-### 
+### Joona
