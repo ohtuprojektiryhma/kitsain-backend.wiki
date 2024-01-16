@@ -8,7 +8,9 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 ### Eero
 015476991
 
-0; 4; 2024-01-15; alkutapaaminen
+0; 3.5; 2024-01-15; alkutapaaminen
+0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
+
 
 ### Joona
 
