@@ -3,14 +3,14 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 ### Tuupe
 014828935
 
-0; 4; 2024-01-15; alkutapaaminen
+- 0; 4; 2024-01-15; alkutapaaminen
+- 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
 
 ### Eero
 015476991
 
-0; 3.5; 2024-01-15; alkutapaaminen
-
-0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
+- 0; 3.5; 2024-01-15; alkutapaaminen
+- 0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
 
 
 ### Joona
@@ -19,12 +19,9 @@ Formaatti: sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä te
 ### Santeri
 015263036
 
-0; 3.5; 2024-01-15; alkutapaaminen
-
-0; 2; 2024-01-16; alku konfigurointia
-
-0; 1; 2024-01-16; product backlogin suunnittelua
-
-0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
+- 0; 3.5; 2024-01-15; alkutapaaminen
+- 0; 2; 2024-01-16; alku konfigurointia
+- 0; 1; 2024-01-16; product backlogin suunnittelua
+- 0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
 
 
