@@ -7,10 +7,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
 
 ### Eero
-015476991
-
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
-- 015476991; 0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
+- 015476991; 0; 5; 2024-01-16; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
+- 015476991; 0; 5; 2024-01-18; Dockerfilen luonti, dockeriin tutustuminen ja configurointi, OpenAI promptin parannus
 
 
 ### Joona
