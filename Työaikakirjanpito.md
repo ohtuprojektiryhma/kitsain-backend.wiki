@@ -14,7 +14,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 
 ### Joona
-
+- 015072926; 0; 4; 2024-01-15; alkutapaaminen
+- 015072926; 0; 5; 2024-01-16; konfigurointi, projektin käytännöt, taustatutkimus
 
 ### Santeri
 - 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
