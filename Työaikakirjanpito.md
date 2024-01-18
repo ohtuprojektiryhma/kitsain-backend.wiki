@@ -27,5 +27,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
 
+### Iris
+- 017087142; 0; 4; 2024-01-15; alkutapaaminen
+- 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
+- 017087142; 0; 5; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
 
 
