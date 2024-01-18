@@ -1,3 +1,0 @@
-- 017087142; 0; 4; 2024-01-15; alkutapaaminen
-- 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
-- 017087142; 0; 5; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
