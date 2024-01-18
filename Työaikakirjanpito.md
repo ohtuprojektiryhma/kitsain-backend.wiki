@@ -9,8 +9,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 ### Eero
 015476991
 
-- 0; 3.5; 2024-01-15; alkutapaaminen
-- 0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
+- 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
+- 015476991; 0; 5; 2024-01-15; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
 
 
 ### Joona
