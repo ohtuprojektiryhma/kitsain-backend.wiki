@@ -22,6 +22,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015263036; 0; 1; 2024-01-16; product backlogin suunnittelua
 - 015263036; 0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
 - 015263036; 0; 5; 2024-01-18; Walking Skeleton sovelluksen tekemistä, ja OpenAI API:n opiskelua
+- 015263036; 0; 3.5; 2024-01-22; Asiakastapaamiseen valmistautumista, ja Djangon REST API:n opiskelua
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
