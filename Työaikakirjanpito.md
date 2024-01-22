@@ -35,4 +35,4 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
 - 017087142; 0; 3; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
 
-
+### Atte
