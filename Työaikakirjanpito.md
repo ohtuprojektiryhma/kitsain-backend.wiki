@@ -1,10 +1,10 @@
 Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä teit
 
 ### Tuupe
-014828935
-
-- 0; 4; 2024-01-15; alkutapaaminen
-- 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
+- 014828935; 0; 4; 2024-01-15; alkutapaaminen
+- 014828935; 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
+- 014828935; 0; 2; 2024-01-23; asiakastapaaminen ja retro
+- 014828935; 1; 4; 2024-01-23; djangon ja flaskin tunkkaus
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
