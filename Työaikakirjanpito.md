@@ -10,6 +10,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015476991; 0; 5; 2024-01-16; konfiguraatiota, backlog suunnittelua, tuntikirjanpidon formatointi, tekninen suunnittelu, django frameworkin aloitus
 - 015476991; 0; 5; 2024-01-18; Dockerfilen luonti, dockeriin tutustuminen ja configurointi, OpenAI promptin parannus
+- 015476991; 0; 4; 2024-01-22; Openshift staging tutkimista ja yritystä saada kontti pyörimään Openshift palvelimella, Dockerfilen muokkaamista
+- 015476991; 0; 1.5; 2024-01-23; Asiakaspalaveri, retrospektiivi
 
 
 ### Joona
