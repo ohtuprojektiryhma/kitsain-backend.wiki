@@ -43,4 +43,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen
-- 015328379; 0; 5; 2024-01-15; konfigurointi, backendin tutkiminen
+- 015328379; 0; 5; 2024-01-22; konfigurointi, backendin tutkiminen
+- 015328379; 1; 1.5; 2024-01-23; asiakastapaaminen, retrospektiivi
+- 015328379; 1; 2; 2024-01-23; ruokailu, djangon opiskelua 
