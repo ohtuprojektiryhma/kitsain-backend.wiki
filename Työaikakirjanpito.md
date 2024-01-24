@@ -30,6 +30,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015263036; 0; 3.5; 2024-01-22; Asiakastapaamiseen valmistautumista, ja Djangon REST API:n opiskelua
 - 015263036; 0; 2; 2024-01-23; asiakastapaaminen ja retro
 - 015263036; 1; 4; 2024-01-23; Sprintin 1 alkukonfigurointia, ja flask API:n parikoodausta
+- 015263036; 1; 5; 2024-01-24; hallinnollisia kommunikointi tehtäviä ja api kutsujen testaamisen tutkimista, sekä parikoodausta
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
@@ -45,12 +46,12 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
 - 017087142; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
 - 017087142; 0; 3; 2024-01-22; agenda asiakastapaamiseen ja muuta valmistautumista, taustatutkimista
-- 017087142; 0; 4; 2024-01-22; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
+- 017087142; 0; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
 
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen
 - 015328379; 0; 5; 2024-01-22; konfigurointi, backendin tutkiminen
-- 015328379; 1; 1.5; 2024-01-23; asiakastapaaminen, retrospektiivi
+- 015328379; 0; 1.5; 2024-01-23; asiakastapaaminen, retrospektiivi
 - 015328379; 1; 2; 2024-01-23; djangon opiskelua
 - 015328379; 1; 5; 2024-01-24; väliaikaisen frontendin kehittelyä
