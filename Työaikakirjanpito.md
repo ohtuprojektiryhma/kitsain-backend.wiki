@@ -36,6 +36,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 0; 4; 2024-01-18; RestApin aloittelua
 - 015929862; 0; 2; 2024-01-19; djangon opettelua
 - 015929862; 0; 4; 2024-01-22; RestApin kirjoittelua
+- 015929862; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, django koodin esitys
+- 015929862; 1; 4; 2024-01-24; daily scrum, tutkimista openai reseptin laadunvalvontaa 
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
