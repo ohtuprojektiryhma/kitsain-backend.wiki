@@ -13,6 +13,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 0; 4; 2024-01-22; Openshift staging tutkimista ja yritystä saada kontti pyörimään Openshift palvelimella, Dockerfilen muokkaamista
 - 015476991; 0; 1.5; 2024-01-23; Asiakaspalaveri, retrospektiivi
 - 015476991; 1; 1.5; 2024-01-23; User story taskien kehittelyä
+- 015476991; 1; 5; 2024-01-24; Väliaikaisen frontendin kehittelyä
 
 
 ### Joona
