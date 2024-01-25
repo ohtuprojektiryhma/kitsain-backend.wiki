@@ -15,6 +15,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 0; 1.5; 2024-01-23; Asiakaspalaveri, retrospektiivi
 - 015476991; 1; 1.5; 2024-01-23; User story taskien kehittelyä
 - 015476991; 1; 5; 2024-01-24; Väliaikaisen frontendin kehittelyä
+- 015476991; 1; 3; 2024-01-25; Väliaikaisen tallennettujen reseptien tarkastelusivua
 
 
 ### Joona
