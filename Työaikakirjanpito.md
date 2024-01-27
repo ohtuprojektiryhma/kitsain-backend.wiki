@@ -35,6 +35,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015263036; 1; 4; 2024-01-23; Sprintin 1 alkukonfigurointia, ja flask API:n parikoodausta
 - 015263036; 1; 5; 2024-01-24; hallinnollisia kommunikointi tehtäviä ja api kutsujen testaamisen tutkimista, sekä parikoodausta
 - 015263036; 1; 3; 2024-01-25; OpenShift dokumentaation opiskelua, ja tiimin kanssa keskustelua projektista yleisesti
+- 015263036; 1; 0.5; 2024-01-27; Viestintä Discordissa projektiin liittyvistä päivityksistä
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
