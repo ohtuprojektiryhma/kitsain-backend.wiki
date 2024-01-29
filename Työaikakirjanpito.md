@@ -62,3 +62,4 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328379; 1; 2; 2024-01-23; djangon opiskelua
 - 015328379; 1; 5; 2024-01-24; väliaikaisen frontendin kehittelyä
 - 015328379; 1; 2; 2024-01-25; koodiin tutustumista ja sen siivousta
+- 015328379; 1; 3; 2024-01-29; frontendin kehittelyä
