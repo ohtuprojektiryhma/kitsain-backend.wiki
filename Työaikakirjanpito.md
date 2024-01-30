@@ -25,6 +25,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 0; 5; 2024-01-18; dockerin ja konttien tutkimista, openshiftin opiskelua
 - 015072926; 1; 5; 2024-01-24; dockerin ja openshiftin säätämistä
 - 015072926; 1; 5; 2024-01-25; openshift opiskelu/säätö
+- 015072926; 1; 5; 2024-01-29; openshift säätö, koodin tutkiskelu, konsultointi.
 
 ### Santeri
 - 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
