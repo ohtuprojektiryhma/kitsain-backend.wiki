@@ -7,6 +7,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 1; 4; 2024-01-23; djangon ja flaskin tunkkaus
 - 014828935; 1; 4; 2024-01-24; toteutin reseptien muokkaustoiminnon, kirjoitin rest-api-dokumentaation
 - 014828935; 1; 6; 2024-01-29; koodin refaktorointia, docker-kuvan korjaus
+- 014828935; 1; 4; 2024-01-30; testit reseptien muokkaukselle, kubernetes/openshift opettelua ja opetusta
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
