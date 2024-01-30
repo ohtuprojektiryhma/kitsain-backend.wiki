@@ -57,11 +57,11 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
 - 017087142; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
 - 017087142; 0; 3; 2024-01-22; agenda asiakastapaamiseen ja muuta valmistautumista, taustatutkimista
-- 017087142; 0; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
-- 017087142; 0; 3; 2024-01-27; taustatutkimusta (fine-tuning, prompt engineering)
-- 017087142; 0; 3; 2024-01-28; taustatutkimusta 
+- 017087142; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
+- 017087142; 1; 3; 2024-01-27; taustatutkimusta (fine-tuning, prompt engineering)
+- 017087142; 1; 3; 2024-01-28; taustatutkimusta 
 
-- 017087142; 0; 3; 2024-01-29; koodiin tutustumista 
+- 017087142; 1; 3; 2024-01-29; koodiin tutustumista 
 
 
 
