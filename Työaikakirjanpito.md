@@ -30,20 +30,33 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 1; 5; 2024-01-30; openshift, konsultointi, promptaus-tutkimusta.
 
 ### Santeri
-- 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
-- 015263036; 0; 2; 2024-01-16; alku konfigurointia
-- 015263036; 0; 1; 2024-01-16; product backlogin suunnittelua
-- 015263036; 0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
-- 015263036; 0; 5; 2024-01-18; Walking Skeleton sovelluksen tekemistä, ja OpenAI API:n opiskelua
-- 015263036; 0; 3.5; 2024-01-22; Asiakastapaamiseen valmistautumista, ja Djangon REST API:n opiskelua
-- 015263036; 0; 2; 2024-01-23; asiakastapaaminen ja retro
-- 015263036; 1; 4; 2024-01-23; Sprintin 1 alkukonfigurointia, ja flask API:n parikoodausta
-- 015263036; 1; 5; 2024-01-24; hallinnollisia kommunikointi tehtäviä ja api kutsujen testaamisen tutkimista, sekä parikoodausta
-- 015263036; 1; 3; 2024-01-25; OpenShift dokumentaation opiskelua, ja tiimin kanssa keskustelua projektista yleisesti
-- 015263036; 1; 0.5; 2024-01-27; Viestintä Discordissa projektiin liittyvistä päivityksistä
-- 015263036; 1; 6; 2024-01-29; Ohjelman ja testien refaktorointia parikoodaten, Docker oppitunti
-- 015263036; 1; 6; 2024-01-30; Daily scrum, business lunch, OpenShift staging palvelun konffaamista, debugausta ja pystytystä
-- 015263036; 1; 5; 2024-01-31; UI-paja, alustavan testi websivun UI-suunnittelu, Flutter-appiin tutustumista
+015263036; 0; 3.5; 2024-01-15; alkutapaaminen
+
+015263036; 0; 2; 2024-01-16; alku konfigurointia
+
+015263036; 0; 1; 2024-01-16; product backlogin suunnittelua
+
+015263036; 0; 2; 2024-01-16; OpenAI API:n tutkimista, ja testi koodin kirjoitusta
+
+015263036; 0; 5; 2024-01-18; Walking Skeleton sovelluksen tekemistä, ja OpenAI API:n opiskelua
+
+015263036; 0; 3.5; 2024-01-22; Asiakastapaamiseen valmistautumista, ja Djangon REST API:n opiskelua
+
+015263036; 0; 2; 2024-01-23; asiakastapaaminen ja retro
+
+015263036; 1; 4; 2024-01-23; Sprintin 1 alkukonfigurointia, ja flask API:n parikoodausta
+
+015263036; 1; 5; 2024-01-24; hallinnollisia kommunikointi tehtäviä ja api kutsujen testaamisen tutkimista, sekä parikoodausta
+
+015263036; 1; 3; 2024-01-25; OpenShift dokumentaation opiskelua, ja tiimin kanssa keskustelua projektista yleisesti
+
+015263036; 1; 0.5; 2024-01-27; Viestintä Discordissa projektiin liittyvistä päivityksistä
+
+015263036; 1; 6; 2024-01-29; Ohjelman ja testien refaktorointia parikoodaten, Docker oppitunti
+
+015263036; 1; 6; 2024-01-30; Daily scrum, business lunch, OpenShift staging palvelun konffaamista, debugausta ja pystytystä
+
+015263036; 1; 5; 2024-01-31; UI-paja, alustavan testi websivun UI-suunnittelu, Flutter-appiin tutustumista
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
