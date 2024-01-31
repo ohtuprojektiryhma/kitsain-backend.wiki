@@ -43,6 +43,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015263036; 1; 0.5; 2024-01-27; Viestintä Discordissa projektiin liittyvistä päivityksistä
 - 015263036; 1; 6; 2024-01-29; Ohjelman ja testien refaktorointia parikoodaten, Docker oppitunti
 - 015263036; 1; 6; 2024-01-30; Daily scrum, business lunch, OpenShift staging palvelun konffaamista, debugausta ja pystytystä
+- 015263036; 1; 5; 2024-01-31; UI-paja, alustavan testi websivun UI-suunnittelu, Flutter-appiin tutustumista
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
