@@ -84,7 +84,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 - 017087142; 1; 3; 2024-01-29; koodiin tutustumista
 - 017087142; 1; 4; 2024-01-30; koodiin ja testeihin tutustumista, aloitettu tietokantojen luominen + tietokantayhteys
-- 017087142; 1; 4; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektiin tutustumista
+- 017087142; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektiin tutustumista
 
 
 
