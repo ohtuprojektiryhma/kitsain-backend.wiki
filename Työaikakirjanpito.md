@@ -31,6 +31,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 1; 5; 2024-01-29; openshift säätö, koodin tutkiskelu, konsultointi.
 - 015072926; 1; 5; 2024-01-30; openshift, konsultointi, promptaus-tutkimusta.
 - 015072926; 1; 5; 2024-01-31; openai promptaus ja finetuning tutkimus.
+- 015072926; 1; 5; 2024-02-01; openai finetuning, konsultointi, flutter tutkimus.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
