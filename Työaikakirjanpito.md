@@ -8,6 +8,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 1; 4; 2024-01-24; toteutin reseptien muokkaustoiminnon, kirjoitin rest-api-dokumentaation
 - 014828935; 1; 6; 2024-01-29; koodin refaktorointia, docker-kuvan korjaus
 - 014828935; 1; 4; 2024-01-30; testit reseptien muokkaukselle, kubernetes/openshift opettelua ja opetusta
+- 014828935; 1; 5; 2024-02-01; asensin flutterin, sain edellisen kitsain-sovelluksen kääntymään, debuggasin aten postgresiä
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
@@ -19,7 +20,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 1; 5; 2024-01-24; Väliaikaisen frontendin kehittelyä
 - 015476991; 1; 3; 2024-01-25; Väliaikaisen tallennettujen reseptien tarkastelusivua
 - 015476991; 1; 5; 2024-01-31; Reseptien tallennusta tietokantaan ja tiedostoon
-- 015476991; 1; 6; 2024-02-1; Kommunikaation parannusta, kehitysideoista keskustelua, CI:n korjausta, tietokannan yhdistämistä väliaikaiseen frontendiin 
+- 015476991; 1; 6; 2024-02-01; Kommunikaation parannusta, kehitysideoista keskustelua, CI:n korjausta, tietokannan yhdistämistä väliaikaiseen frontendiin 
 
 
 ### Joona
