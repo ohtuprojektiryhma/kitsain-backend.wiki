@@ -21,6 +21,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 1; 3; 2024-01-25; Väliaikaisen tallennettujen reseptien tarkastelusivua
 - 015476991; 1; 5; 2024-01-31; Reseptien tallennusta tietokantaan ja tiedostoon
 - 015476991; 1; 6; 2024-02-01; Kommunikaation parannusta, kehitysideoista keskustelua, CI:n korjausta, tietokannan yhdistämistä väliaikaiseen frontendiin 
+- 015476991; 1; 5; 2024-02-02; Koodin refaktorointia, tietokannan ja tiedostojen tallennus sekä luvun parannusta, flutterin asennusta.
 
 
 ### Joona
