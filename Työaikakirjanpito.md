@@ -64,6 +64,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 1; 5; 2024-01-31; UI-paja, alustavan testi websivun UI-suunnittelu, Flutter-appiin tutustumista
 
+015263036; 1; 1; 2024-02-01; Daily scrum, ja nopea katsaus aikaisempaan flutter appiin
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
