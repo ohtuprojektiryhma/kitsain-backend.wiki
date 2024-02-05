@@ -93,7 +93,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 1; 3; 2024-01-29; koodiin tutustumista
 - 017087142; 1; 4; 2024-01-30; koodiin ja testeihin tutustumista, aloitettu tietokantojen luominen + tietokantayhteys
 - 017087142; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektiin tutustumista
-- 017087142; 1; 3; 2024-02-4; Open food facts, Flutteriin perehtymistä
+- 017087142; 1; 2; 2024-02-1; juteltiin projektiin suunnasta, säädin koneen kanssa
+- 017087142; 1; 2; 2024-02-4; Open food facts ja Flutteriin perehtymistä
+- 017087142; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
 
 
 
