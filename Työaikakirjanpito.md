@@ -117,4 +117,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328379; 1; 5; 2024-01-31; entities-tiedosto, frontendin kehittelyä
 - 015328379; 1; 4.5; 2024-02-01; flutteriin perehtymistä, postgresql ihmettelyä
 - 015328379; 1; 2.5; 2024-02-02; flutteriin ja dartiin perehtymistä
-- 015328378: 1; 3; 2024-02-05; lisää postgresql ihmettelyä, frontendin kehitystä
+
+- 015328378; 1; 3; 2024-02-05; lisää postgresql ihmettelyä, frontendin kehitystä
+- 015328378; 1; 6; 2024-02-06; frontendin saattaminen demokuntoon, jatkokehityskeskustelua, openshiftiin tutustumista 
