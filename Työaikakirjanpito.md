@@ -70,6 +70,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 1; 4.5; 2024-02-05; Koodikatselmointia, refaktorointia, flutter tutkimusta, ja asiakastapaamiseen valmistelua
 
+015263036; 1; 3.5; 2024-02-06; OpenAI API:n fine-tuning tutkimusta ja suunnittelua, demo käyttöliittymän parikoodausta
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
