@@ -23,7 +23,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 1; 5; 2024-01-31; Reseptien tallennusta tietokantaan ja tiedostoon
 - 015476991; 1; 6; 2024-02-01; Kommunikaation parannusta, kehitysideoista keskustelua, CI:n korjausta, tietokannan yhdistämistä väliaikaiseen frontendiin 
 - 015476991; 1; 5; 2024-02-02; Koodin refaktorointia, tietokannan ja tiedostojen tallennus sekä luvun parannusta, flutterin asennusta.
-- 015476991; 1; 3; 2024-02-06; Tiedostojen debuggausta, flutterin asennusta ja tutustumista, openshiftin debuggausta.
+- 015476991; 1; 3; 2024-02-05; Tiedostojen debuggausta, flutterin asennusta ja tutustumista, openshiftin debuggausta.
+- 015476991; 1; 6; 2024-02-06; Openshift kuntoon, frontendiin pieniä muutoksia, ensimmäisen flutter testisovelluksen kehitystä, koodin refaktorointia, keskustelua jatkokehityksestä, demoon valmistelua
 
 
 ### Joona
