@@ -11,6 +11,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 1; 5; 2024-02-01; asensin flutterin, sain edellisen kitsain-sovelluksen kääntymään, debuggasin aten postgresiä
 - 014828935; 1; 5; 2024-02-05; flutterin kääntämistä ja sen säätöä, debuggasin muiden flutteria ja openshiftiä
 - 014828935; 1; 3; 2024-02-07; asiakastapaaminen ja retro
+- 014828935; 2; 2; 2024-02-07; docker-koulutus muille ryhmäläisille
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
