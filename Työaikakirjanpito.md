@@ -76,6 +76,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 1; 3.5; 2024-02-06; OpenAI API:n fine-tuning tutkimusta ja suunnittelua, demo käyttöliittymän parikoodausta
 
+015263036; 1; 3; 2024-02-07; Asiakastapaaminen, retro ja User storien muotoilua sekä alustavaa taskeihin jakoa
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
@@ -85,7 +87,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, django koodin esitys
 - 015929862; 1; 4; 2024-01-24; daily scrum, tutkimista openai reseptin laadunvalvontaa 
 - 015929862; 1; 4; 2024-01-26; tutkimista openai reseptin laadunvalvontaaa ja CICD putken opiskelua
-- 015929862; 1; 2; 2024-01-27; CICD putken opiskelua  
+- 015929862; 1; 2; 2024-01-27; CICD putken opiskelua
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
