@@ -79,6 +79,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 1; 3; 2024-02-07; Asiakastapaaminen, retro ja User storien muotoilua sekä alustavaa taskeihin jakoa
 
+015263036; 2; 5; 2024-02-08; Daily scrum, fine-tuning datan valmistelua
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
