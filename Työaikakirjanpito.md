@@ -92,6 +92,11 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 1; 4; 2024-01-24; daily scrum, tutkimista openai reseptin laadunvalvontaa 
 - 015929862; 1; 4; 2024-01-26; tutkimista openai reseptin laadunvalvontaaa ja CICD putken opiskelua
 - 015929862; 1; 2; 2024-01-27; CICD putken opiskelua
+- 015929862; 1; 5; 2024-01-30; OpenFoodfacts API tutustumista ja testaamista
+- 015929862; 1; 4; 2024-01-31; OpenFoodfacts API tutustumista ja testaamista
+- 015929862; 2; 3; 2024-02-06; Flutteriin ja dockeriin tutustumista + sairaana 2024-01-31 - 2024-02-08 joten tunnit jäänyt vähän vähiin.
+- 015929862; 2; 3; 2024-02-07; Flutteriin ja dockeriin tutustumista
+- 015929862; 2; 3; 2024-02-08; Flutteriin ja dockeriin tutustumista
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
