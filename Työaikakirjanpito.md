@@ -45,6 +45,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 1; 5; 2024-02-06; flutterin opiskelu ja edellisen kitsain sovelluksen tutkiminen.
 - 015072926; 2; 4; 2024-02-07; flutterin opiskelu, asiakastapaaminen, retro.
 - 015072926; 2; 6.5; 2024-02-08; flutterin säätö, edellisen kitsain sovelluksen korjaaminen.
+- 015072926; 2; 8; 2024-02-12; flutter sovelluksen debuggaus ja muokkaus, konsultointi.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
