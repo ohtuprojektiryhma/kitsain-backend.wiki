@@ -138,3 +138,5 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328378; 1; 6; 2024-02-06; frontendin saattaminen demokuntoon, jatkokehityskeskustelua, openshiftiin tutustumista
 - 015328378; 1; 3; 2024-02-07; asiakastapaaminen, retro
 - 015328378; 2; 3; 2024-02-07; flutteriin perehtymistä, dockerin opettelua
+
+- 015328378; 2; 3; 2024-02-12; flutter-debuggausta
