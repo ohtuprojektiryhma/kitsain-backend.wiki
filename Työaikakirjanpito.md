@@ -13,6 +13,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 1; 3; 2024-02-07; asiakastapaaminen ja retro
 - 014828935; 2; 2; 2024-02-07; docker-koulutus muille ryhmäläisille
 - 014828935; 2; 5; 2024-02-08; flutterin kääntäminen debug-tilassa
+- 014828935; 2; 3; 2024-02-14; google-kirjautumisen konfigurointi flutterissa, koodin opettelua
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
