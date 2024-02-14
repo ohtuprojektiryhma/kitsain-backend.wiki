@@ -129,7 +129,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 - 017087142; 2; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
 - 017087142; 2; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
-- 017087142; 2; 6,5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
+
+- 017087142; 3; 6,5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
+- 017087142; 3; 6,5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
 
 
 
