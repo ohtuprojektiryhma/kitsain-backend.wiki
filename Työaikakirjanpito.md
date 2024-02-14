@@ -154,3 +154,4 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 - 015328378; 2; 3; 2024-02-12; flutter-debuggausta
 - 015328378; 2; 6; 2024-02-13; flutter-debuggausta, fine tuningiin perehtymistä
+- 015328378; 2; 6; 2024-02-14; käyttiksen asentamista, flutter-säätöä
