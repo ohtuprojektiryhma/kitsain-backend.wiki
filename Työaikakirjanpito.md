@@ -125,13 +125,13 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektin koodiin tutustumista
 - 017087142; 1; 2; 2024-02-1; juteltiin projektiin suunnasta, säädin koneen kanssa
 - 017087142; 1; 2; 2024-02-4; Open food facts ja Flutteriin perehtymistä
-- 017087142; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
 
-- 017087142; 2; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
-- 017087142; 2; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
+- 017087142; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
+- 017087142; 3; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
+- 017087142; 3; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
 
 - 017087142; 3; 6,5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
-- 017087142; 3; 6,5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
+- 017087142; 3; 5,5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
 
 
 
