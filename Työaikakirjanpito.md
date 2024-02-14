@@ -91,6 +91,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 2; 6; 2024-02-13; Daily scrum, fine-tuning datan viimeistely, ja ensimmäisen fine-tuning työn ajaminen, sekä työn testaus
 
+015263036; 2; 4; 2024-02-14; Tunin tiimin demo appin kokeilua, uusien reseptin generointi vaihtoehtoiden lisääminen sovellukseen, ja API dokumentaatioon
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
