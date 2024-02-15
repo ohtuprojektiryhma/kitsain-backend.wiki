@@ -1,6 +1,29 @@
 ## Sprint 0 Retro
 
-- ToDO
+### Start
+- doing tests
+- pair-coding
+- make installation and starting instructions
+- make test, architecture documents
+- make user manual
+
+### Stop
+
+- pushing before linting
+
+### Continue
+- good communication 
+- coding at the same place
+
+### More of
+
+- clear division of work, clearer daily scrums
+- clear architecture (agree on architecture together so everyone knows)
+- more overlooking code so everyone knows quite what happens in which code
+
+### Less of
+
+- no entries
 
 ## Sprint 1 Retro
 
