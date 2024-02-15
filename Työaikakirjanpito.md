@@ -135,6 +135,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 - 017087142; 3; 6,5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
 - 017087142; 3; 5,5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
+- 017087142; 3; 5,5; 2024-02-15; jatkoin rajapinnan kutsumista ja reseptivälilehteä, tutustuin koodiin, konsultointi
 
 
 
