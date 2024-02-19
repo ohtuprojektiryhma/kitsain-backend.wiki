@@ -141,6 +141,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 3; 5.5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
 - 017087142; 3; 5.5; 2024-02-15; jatkoin rajapinnan kutsumista ja reseptivälilehteä, tutustuin koodiin, konsultointi
 - 017087142; 3; 0.5; 2024-02-15; debuggaus, viestittely
+- 017087142; 3; 4; 2024-02-19; daily, yritin saada testejä toimimaan, ruokailu, change-toiminnon aloitus
 
 
 ### Atte
