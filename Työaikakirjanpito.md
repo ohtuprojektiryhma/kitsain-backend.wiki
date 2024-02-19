@@ -113,6 +113,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 2; 3; 2024-02-07; Flutteriin ja dockeriin tutustumista
 - 015929862; 2; 3; 2024-02-08; Flutteriin ja dockeriin tutustumista
 - 015929862; 2; 5; 2024-02-13; Flutterin asennus ja frontti koodiin tutustumista
+- 015929862; 2; 5; 2024-02-14; Frontti koodiin tutustumista
+- 015929862; 2; 5; 2024-02-15; Frontti koodiin tutustumista
+- 015929862; 2; 5; 2024-02-19; Parannettu resepti cardien ulkonäköä, daily scrum
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
