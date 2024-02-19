@@ -33,6 +33,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 1; 3; 2024-02-07; Asiakaspalaveri + retro
 - 015476991; 2; 6; 2024-02-12; Flutterin debuggausta ja asennusta, valmiin kitsain flutter koodin tutkimista, tietokanta valinnoista keskustelua,
 - 015476991; 2; 7; 2024-02-13; Edelleen flutteriin tutustumista ja aikaisemman spagettikoodin järkeilyä + muiden kanssa debuggausta ja avointa keskustelua kehityksestä, realmiin tutustumista
+- 015476991; 2; 3; 2024-02-13; Tuni ryhmän projektin asennusta ja tutustumista, lisää flutter koodin debuggausta ja tutkimista
+- 015476991; 2; 5; 2024-02-19; Reseptin generoimissivulle pantryn lisäämistä, reseptien tallennuksen jokaiselle reseptille uniikki id muuttuja
+
 
 
 
