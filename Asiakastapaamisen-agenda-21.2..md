@@ -1,0 +1,8 @@
+- Demo + näytetään backlogista mitä ollaan tehty
+- Asiakkaalla kysymyksiä?
+- Mitä tehdään seuraavaksi?
+- OpenAI-krediitit (ja Azure-tunnarit)?
+- Kyssäri: Saadaanko refaktoroida vapaasti mitä vaan koodia? 
+- Kyssäri: Mitä vapauksia meillä on UI:n suhteen?
+- Valitaan mitä halutaan seuraavaan sprinttiin (backlogissa ehdotuksia)
+- Sovitaan seuraava tapaaminen vasta kolmen viikon päähän viikolle 11.-18.3., koska edeltävä viikko tenttiviikko
