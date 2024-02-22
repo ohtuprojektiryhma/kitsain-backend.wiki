@@ -12,3 +12,25 @@
   - näissä linkki bäkkäriin
 - reseptien tallentaminen aikaleimalla
 - **keskitytään käyttöliittymään**
+
+# Tapaaminen 22.2.
+## ohjelmakommentit
+-keittiötarvikkeiden muistaminen
+-keittiön lokaatio? esim. mökki.
+-reseptit tasksiin
+-generointisivun ohjeet tekstikentästä otsikoihin.
+-generointisivu slideshowna?
+-lokalisaatio?
+-pantry googleen/tasksiin
+-resepteihin aikaleimat/kommentit
+-reseptit hävikkituotteista
+-ääniohjaus ja ohjeiden ääneen luku myöhemmissä sprinteissä
+## muut asiat
+-creditit selvitetään
+-tunin tiimin kanssa ohjelmat yhdistetään jos mahdollista jossain vaiheessa projektin lopussa
+-yhteistyöstä tunin kanssa voi keskustella, ei välttämätöntä.
+-palaveri kerran viikossa yhden tunilaisen, yhden meidän tiimiläisen ja villen kanssa?
+-vanhaan koodiin vapaat kädet, mahdollinen kommunikointi tunin kanssa yhteensopivuudesta
+-tunin tiimille oikeuded backlogin näkemiseen ja toisinpäin
+-toiminnallisuus ennen UI:ta
+-seuraava tapaaminen 14.3 klo 11 livenä alustavasti
