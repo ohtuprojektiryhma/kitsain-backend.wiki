@@ -108,6 +108,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 2; 5; 2024-02-21; flutter debuggausta, iOS sovelluksen kääntämisen konffaamista ja debuggausta, uusien finetuning mallien luonti
 
+015263036; 2; 3; 2024-02-22; asiakastapaaminen, retro ja business lunch
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
