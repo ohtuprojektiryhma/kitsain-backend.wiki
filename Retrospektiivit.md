@@ -51,3 +51,25 @@
 ### Less of
 
 - CI punasella
+
+## Sprint 2 Retro
+
+### Start
+
+- 
+
+### Stop
+
+- 
+
+### Continue
+
+-
+
+### More of
+
+- 
+
+### Less of
+
+-
