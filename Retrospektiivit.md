@@ -55,21 +55,25 @@
 ## Sprint 2 Retro
 
 ### Start
-
-- 
+- Uudet keskeneräiset muutokset pushataan featurebrancheihin
+- Taskien estimointi
 
 ### Stop
 
-- 
+- Ei committeja, jotka rikkovat sovelluksen
 
 ### Continue
-
--
+- Hyvät commitit
+- Ilmoittaa koska tulee luolaan
+- Hyvät dailyt ja työnjaot
 
 ### More of
-
-- 
+- Preferoi discord viestejä kysymyksissä verrattuna asiakaspalaverissa
+- Enemmän testausta
+- Backlogin hyödyntäminen
+- Avun pyytäminen
+- Enemmän koodikatselmointeja
 
 ### Less of
-
+- Vähemmän copy pastea
 -
