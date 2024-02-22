@@ -184,3 +184,5 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328378; 2; 3; 2024-02-19; sovellukseen perehtymistä, flutter-tutoriaalin tekoa
 - 015328378; 2; 6; 2024-02-20; fronttiin perehtymistä, reseptikorttien muokkausta
 - 015328378; 2; 2.5; 2024-02-21; finetuningia ja sen testailua, asiakastapaamisen suunnittelua
+- 015328378; 2; 3; 2024-02-22; asiakastapaaminen, retro
+- 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
