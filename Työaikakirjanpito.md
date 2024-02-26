@@ -160,6 +160,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 3; 6; 2024-02-21; daily, change-toiminnon jatkaminen, ruokailu, emulaattorin kanssa säätäminen
 - 017087142; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
 
+- 017087142; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
