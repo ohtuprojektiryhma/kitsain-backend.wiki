@@ -34,12 +34,15 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 1; 3; 2024-02-05; Tiedostojen debuggausta, flutterin asennusta ja tutustumista, openshiftin debuggausta.
 - 015476991; 1; 6; 2024-02-06; Openshift kuntoon, frontendiin pieniä muutoksia, ensimmäisen flutter testisovelluksen kehitystä, koodin refaktorointia, keskustelua jatkokehityksestä, demoon valmistelua
 - 015476991; 1; 3; 2024-02-07; Asiakaspalaveri + retro
-- 015476991; 2; 6; 2024-02-12; Flutterin debuggausta ja asennusta, valmiin kitsain flutter koodin tutkimista, tietokanta valinnoista keskustelua,
+- 015476991; 2; 6; 2024-02-12; Flutterin debuggausta ja asennusta, valmiin kitsain flutter koodin tutkimista, tietokanta valinnoista keskustelua
 - 015476991; 2; 7; 2024-02-13; Edelleen flutteriin tutustumista ja aikaisemman spagettikoodin järkeilyä + muiden kanssa debuggausta ja avointa keskustelua kehityksestä, realmiin tutustumista
 - 015476991; 2; 3; 2024-02-13; Tuni ryhmän projektin asennusta ja tutustumista, lisää flutter koodin debuggausta ja tutkimista
 - 015476991; 2; 5; 2024-02-19; Reseptin generoimissivulle pantryn lisäämistä, reseptien tallennuksen jokaiselle reseptille uniikki id muuttuja
 - 015476991; 2; 3; 2024-02-20; Testien debuggausta vailla toimivaa tulosta
 - 015476991; 2; 4; 2024-02-21; Lisää testien debuggausta, pantry toimintojen lisäystä reseptin generoimissivulle
+- 015476991; 2; 4; 2024-02-22; Demoon valmistuminen, asiakaspalaveri, retro, taskien suunnitelu
+- 015476991; 3; 6; 2024-02-26; Vanhentumassa olevien ainesosien näyttäminen reseptin luomissivulla, muuta debuggausta, keskustelua käyttöliittymästä
+
 
 
 
