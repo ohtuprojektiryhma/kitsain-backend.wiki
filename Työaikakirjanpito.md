@@ -195,3 +195,4 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
 
 - 015328378; 3; 3; 2024-02-26; frontendin debuggailua
+- 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
