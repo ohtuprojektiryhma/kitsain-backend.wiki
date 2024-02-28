@@ -59,7 +59,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 1; 5; 2024-01-31; openai promptaus ja finetuning tutkimus.
 - 015072926; 1; 5; 2024-02-01; openai finetuning, konsultointi, flutter tutkimus.
 - 015072926; 1; 5; 2024-02-06; flutterin opiskelu ja edellisen kitsain sovelluksen tutkiminen.
-- 015072926; 2; 4; 2024-02-07; flutterin opiskelu, asiakastapaaminen, retro.
+- 015072926; 1; 4; 2024-02-07; flutterin opiskelu, asiakastapaaminen, retro.
 - 015072926; 2; 6.5; 2024-02-08; flutterin säätö, edellisen kitsain sovelluksen korjaaminen.
 - 015072926; 2; 8; 2024-02-12; flutter sovelluksen debuggaus ja muokkaus, konsultointi.
 - 015072926; 2; 7; 2024-02-13; flutter sovelluksen debuggaus, realm tietokannan säätö.
