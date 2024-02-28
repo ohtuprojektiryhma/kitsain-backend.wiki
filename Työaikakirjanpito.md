@@ -65,8 +65,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 2; 7; 2024-02-13; flutter sovelluksen debuggaus, realm tietokannan säätö.
 - 015072926; 2; 6; 2024-02-20; debuggaus ja reseptien luonnin yhdistäminen tietokantaan.
 - 015072926; 2; 5; 2024-02-21; debuggaus ja reseptisivun parantelu.
-- 015072926; 2; 4; 2024-02-22; Asiakastapaaminen, retro, taskeista keskustelu.
-- 015072926; 2; 7; 2024-02-27; Reseptien muuttamisominaisuuden tekemistä, debuggausta ja konsultointia.
+- 015072926; 3; 4; 2024-02-22; Asiakastapaaminen, retro, taskeista keskustelu.
+- 015072926; 3; 7; 2024-02-27; Reseptien muuttamisominaisuuden tekemistä, debuggausta ja konsultointia.
 
 
 ### Santeri
