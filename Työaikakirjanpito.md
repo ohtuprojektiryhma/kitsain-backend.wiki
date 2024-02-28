@@ -18,7 +18,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 2; 8; 2024-02-20; backendin refaktorointi ja koodikatselmointi
 - 014828935; 2; 2; 2024-02-22; asiakastapaaminen ja retro
 - 014828935; 3; 4; 2024-02-22; frontend tukemaan backendin refaktorointia
-- 014828935; 3; 3; 2024-02-28; keskustelua reseptien muokkaustoiminnosta, yritin tehdä vertaisarviointia ja epäonnistuin
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
@@ -43,8 +42,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 2; 4; 2024-02-21; Lisää testien debuggausta, pantry toimintojen lisäystä reseptin generoimissivulle
 - 015476991; 2; 4; 2024-02-22; Demoon valmistuminen, asiakaspalaveri, retro, taskien suunnitelu
 - 015476991; 3; 6; 2024-02-26; Vanhentumassa olevien ainesosien näyttäminen reseptin luomissivulla, muuta debuggausta, keskustelua käyttöliittymästä
-- 015476991; 3; 6; 2024-02-27; Uusien optional ingredients ja must have ingredients parikoodausta Kasperin kanssa, muiden auttamista ongelmissa, debuggausta, keskustelua käyttöliittymästä
-
 
 
 
@@ -60,16 +57,12 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 1; 5; 2024-01-31; openai promptaus ja finetuning tutkimus.
 - 015072926; 1; 5; 2024-02-01; openai finetuning, konsultointi, flutter tutkimus.
 - 015072926; 1; 5; 2024-02-06; flutterin opiskelu ja edellisen kitsain sovelluksen tutkiminen.
-- 015072926; 1; 4; 2024-02-07; flutterin opiskelu, asiakastapaaminen, retro.
+- 015072926; 2; 4; 2024-02-07; flutterin opiskelu, asiakastapaaminen, retro.
 - 015072926; 2; 6.5; 2024-02-08; flutterin säätö, edellisen kitsain sovelluksen korjaaminen.
 - 015072926; 2; 8; 2024-02-12; flutter sovelluksen debuggaus ja muokkaus, konsultointi.
 - 015072926; 2; 7; 2024-02-13; flutter sovelluksen debuggaus, realm tietokannan säätö.
 - 015072926; 2; 6; 2024-02-20; debuggaus ja reseptien luonnin yhdistäminen tietokantaan.
 - 015072926; 2; 5; 2024-02-21; debuggaus ja reseptisivun parantelu.
-- 015072926; 2; 4; 2024-02-22; Asiakastapaaminen, retro, taskeista keskustelu.
-- 015072926; 3; 7; 2024-02-27; Reseptien muuttamisominaisuuden tekemistä, debuggausta ja konsultointia.
-- 015072926; 3; 6; 2024-02-28; Reseptien muuttamisominaisuuden jatko, debuggaus ja vertaisarviointi.
-
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
@@ -122,8 +115,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 2; 3; 2024-02-22; asiakastapaaminen, retro ja business lunch
 
-015263036; 3; 5; 2024-02-27; välidemon valmistelua
-
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
@@ -143,6 +134,10 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 2; 5; 2024-02-14; Frontti koodiin tutustumista
 - 015929862; 2; 5; 2024-02-15; Frontti koodiin tutustumista
 - 015929862; 2; 5; 2024-02-19; Parannettu resepti cardien ulkonäköä, daily scrum
+- 015929862; 2; 5; 2024-02-20; Koodin refaktorointia, ja suunniteltu asiakastapaamisen agenda
+- 015929862; 2; 5; 2024-02-21; Koodin refaktorointa ja korjailtu resepti cardeja
+- 015929862; 2; 5; 2024-02-27; Paranneltu ainesosien valintaa reseptin generointi formissa
+- 015929862; 2; 5; 2024-02-28; Paranneltu ainesosien valintaa reseptin generointi formissa + hieman katsottu testejä
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
@@ -173,7 +168,6 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
 
 - 017087142; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
-- 017087142; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
@@ -205,5 +199,3 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
 
 - 015328378; 3; 3; 2024-02-26; frontendin debuggailua
-- 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
-- 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä 
