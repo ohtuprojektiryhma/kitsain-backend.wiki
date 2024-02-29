@@ -42,7 +42,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 2; 4; 2024-02-21; Lisää testien debuggausta, pantry toimintojen lisäystä reseptin generoimissivulle
 - 015476991; 2; 4; 2024-02-22; Demoon valmistuminen, asiakaspalaveri, retro, taskien suunnitelu
 - 015476991; 3; 6; 2024-02-26; Vanhentumassa olevien ainesosien näyttäminen reseptin luomissivulla, muuta debuggausta, keskustelua käyttöliittymästä
-
+- 015476991; 3; 6; 2024-02-27; Uusien optional ingredients ja must have ingredients parikoodausta Kasperin kanssa, muiden auttamista ongelmissa, debuggausta, keskustelua käyttöliittymästä
 
 
 
@@ -63,6 +63,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 2; 7; 2024-02-13; flutter sovelluksen debuggaus, realm tietokannan säätö.
 - 015072926; 2; 6; 2024-02-20; debuggaus ja reseptien luonnin yhdistäminen tietokantaan.
 - 015072926; 2; 5; 2024-02-21; debuggaus ja reseptisivun parantelu.
+- 015072926; 2; 4; 2024-02-22; Asiakastapaaminen, retro, taskeista keskustelu.
+- 015072926; 3; 7; 2024-02-27; Reseptien muuttamisominaisuuden tekemistä, debuggausta ja konsultointia.
+- 015072926; 3; 6; 2024-02-28; Reseptien muuttamisominaisuuden jatko, debuggaus ja vertaisarviointi.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
@@ -172,6 +175,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
 
 - 017087142; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
+- 017087142; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
@@ -203,3 +207,5 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
 
 - 015328378; 3; 3; 2024-02-26; frontendin debuggailua
+- 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
+- 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä 
