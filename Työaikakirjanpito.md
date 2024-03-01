@@ -20,6 +20,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 3; 4; 2024-02-22; frontend tukemaan backendin refaktorointia
 - 014828935; 3; 3; 2024-02-28; keskustelua reseptien muokkaustoiminnosta, yritin tehdä vertaisarviointia ja epäonnistuin
 - 014828935; 3; 4; 2024-02-29; demon videoiden nauhoittamista, vertaisarviointi
+- 014828935; 3; 4; 2024-03-01; välidemo ja lounas
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
