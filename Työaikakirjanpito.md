@@ -127,7 +127,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 3; 5; 2024-02-29; välidemo videon viimeistely ja osa vertaisarvostelusta
 
-015263036; 3; 3; 2024-03-01; välidemo tilaisuus ja esittäminen
+015263036; 3; 4; 2024-03-01; välidemo tilaisuus ja esittäminen, vertaisarvostelu loppuun
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
