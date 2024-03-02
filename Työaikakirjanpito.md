@@ -186,7 +186,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 017087142; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
 - 017087142; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
 - 017087142; 4; 1; 2024-02-29; välidemon diat ja vähän välidemon suunnittelua
-yht 102h
+- 017087142; 4; 4; 2024-03-01; välidemotilaisuus ja aloitin vertaisarviointia
+- 017087142; 4; 1; 2024-03-02; vertaisarviointi loppuun
+yht 107h
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
