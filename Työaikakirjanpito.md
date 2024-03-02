@@ -152,6 +152,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 2; 5; 2024-02-21; Koodin refaktorointa ja korjailtu resepti cardeja
 - 015929862; 3; 5; 2024-02-27; Paranneltu ainesosien valintaa reseptin generointi formissa
 - 015929862; 3; 5; 2024-02-28; Paranneltu ainesosien valintaa reseptin generointi formissa + hieman katsottu testejä
+- 015929862; 3; 4; 2024-03-01; Välidemo + lounas
+- 015929862; 3; 2; 2024-03-02; Vertaisarvioinnit
 
 ### Iris
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
