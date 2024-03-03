@@ -155,7 +155,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 4; 2024-03-01; Välidemo + lounas
 - 015929862; 3; 2; 2024-03-02; Vertaisarvioinnit
 
-### Iris
+### I
 - 017087142; 0; 4; 2024-01-15; alkutapaaminen
 - 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
 - 017087142; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
