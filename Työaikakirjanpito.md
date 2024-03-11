@@ -223,4 +223,5 @@ yht 107h
 
 - 015328378; 3; 3; 2024-02-26; frontendin debuggailua
 - 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
-- 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä 
+- 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä
+- 015328378; 3; 3.5; 2024-03-01; välidemo, lounas
