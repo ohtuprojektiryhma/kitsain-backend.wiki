@@ -160,38 +160,39 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 3; 2024-03-06; Alustava versio kielen vaihto ominaisuudesta valmis
 
 ### I
-- 017087142; 0; 4; 2024-01-15; alkutapaaminen
-- 017087142; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
-- 017087142; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
-- 017087142; 0; 3; 2024-01-22; agenda asiakastapaamiseen ja muuta valmistautumista, taustatutkimista
+- ; 0; 4; 2024-01-15; alkutapaaminen
+- ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
+- ; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
+- ; 0; 3; 2024-01-22; agenda asiakastapaamiseen ja muuta valmistautumista, taustatutkimista
 
-- 017087142; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
-- 017087142; 1; 3; 2024-01-27; taustatutkimusta (fine-tuning, prompt engineering)
-- 017087142; 1; 3; 2024-01-28; taustatutkimusta 
+- ; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
+- ; 1; 3; 2024-01-27; taustatutkimusta (fine-tuning, prompt engineering)
+- ; 1; 3; 2024-01-28; taustatutkimusta 
 
-- 017087142; 1; 3; 2024-01-29; koodiin tutustumista
-- 017087142; 1; 4; 2024-01-30; koodiin ja testeihin tutustumista, aloitettu tietokantojen luominen + tietokantayhteys
-- 017087142; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektin koodiin tutustumista
-- 017087142; 1; 2; 2024-02-1; juteltiin projektiin suunnasta, säädin koneen kanssa
-- 017087142; 1; 2; 2024-02-4; Open food facts ja Flutteriin perehtymistä
+- ; 1; 3; 2024-01-29; koodiin tutustumista
+- ; 1; 4; 2024-01-30; koodiin ja testeihin tutustumista, aloitettu tietokantojen luominen + tietokantayhteys
+- ; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektin koodiin tutustumista
+- ; 1; 2; 2024-02-1; juteltiin projektiin suunnasta, säädin koneen kanssa
+- ; 1; 2; 2024-02-4; Open food facts ja Flutteriin perehtymistä
 
-- 017087142; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
-- 017087142; 3; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
-- 017087142; 3; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
+- ; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
+- ; 3; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
+- ; 3; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
 
-- 017087142; 3; 6.5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
-- 017087142; 3; 5.5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
-- 017087142; 3; 5.5; 2024-02-15; jatkoin rajapinnan kutsumista ja reseptivälilehteä, tutustuin koodiin, konsultointi
-- 017087142; 3; 0.5; 2024-02-15; debuggaus, viestittely
-- 017087142; 3; 4; 2024-02-19; daily, yritin saada testejä toimimaan, ruokailu, change-toiminnon aloitus
-- 017087142; 3; 6; 2024-02-21; daily, change-toiminnon jatkaminen, ruokailu, emulaattorin kanssa säätäminen
-- 017087142; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
+- ; 3; 6.5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
+- ; 3; 5.5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
+- ; 3; 5.5; 2024-02-15; jatkoin rajapinnan kutsumista ja reseptivälilehteä, tutustuin koodiin, konsultointi
+- ; 3; 0.5; 2024-02-15; debuggaus, viestittely
+- ; 3; 4; 2024-02-19; daily, yritin saada testejä toimimaan, ruokailu, change-toiminnon aloitus
+- ; 3; 6; 2024-02-21; daily, change-toiminnon jatkaminen, ruokailu, emulaattorin kanssa säätäminen
+- ; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
 
-- 017087142; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
-- 017087142; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
-- 017087142; 4; 1; 2024-02-29; välidemon diat ja vähän välidemon suunnittelua
-- 017087142; 4; 4; 2024-03-01; välidemotilaisuus ja aloitin vertaisarviointia
-- 017087142; 4; 1; 2024-03-02; vertaisarviointi loppuun
+- ; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
+- ; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
+- ; 4; 1; 2024-02-29; välidemon diat ja vähän välidemon suunnittelua
+- ; 4; 4; 2024-03-01; välidemotilaisuus ja aloitin vertaisarviointia
+- ; 4; 1; 2024-03-02; vertaisarviointi loppuun
+- ; 4; 4.5; 2024-03-12; 
 yht 107h
 
 ### Atte
