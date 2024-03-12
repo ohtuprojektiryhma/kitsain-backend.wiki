@@ -78,4 +78,22 @@
 - Vähemmän copy pastea
 -
 
+## Sprint 3 Retro
+
+### Start
+- 
+
+### Stop
+
+- 
+
+### Continue
+- 
+
+### More of
+- Muistiinpanoja tapaamisista -> paremmin tieto tapaamisessa käydyistä asioista muille tiimin jäsenille
+
+### Less of
+- 
+
 
