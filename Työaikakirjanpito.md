@@ -192,7 +192,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 4; 1; 2024-02-29; välidemon diat ja vähän välidemon suunnittelua
 - ; 4; 4; 2024-03-01; välidemotilaisuus ja aloitin vertaisarviointia
 - ; 4; 1; 2024-03-02; vertaisarviointi loppuun
-- ; 4; 4.5; 2024-03-12; 
+- ; 4; 4.5; 2024-03-12; yleistä keskustelua autentikoinnista, promptista, toteutuksesta, sekalaista
 yht 107h
 
 ### Atte
