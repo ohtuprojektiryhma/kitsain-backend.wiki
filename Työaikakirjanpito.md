@@ -48,6 +48,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 3; 6; 2024-02-26; Vanhentumassa olevien ainesosien näyttäminen reseptin luomissivulla, muuta debuggausta, keskustelua käyttöliittymästä
 - 015476991; 3; 6; 2024-02-27; Uusien optional ingredients ja must have ingredients parikoodausta Kasperin kanssa, muiden auttamista ongelmissa, debuggausta, keskustelua käyttöliittymästä
 - 015476991; 3; 3; 2024-03-12; Koodin refaktorointia ja bugien fixausta, koodin luettavuuden parantamista
+- 015476991; 3; 5; 2024-03-13; Koodin kommentointia, bugien fixausta, refaktorointia
 
 
 
