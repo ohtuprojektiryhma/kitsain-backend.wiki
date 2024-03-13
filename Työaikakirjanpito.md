@@ -162,7 +162,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 2; 2024-03-02; Vertaisarvioinnit
 - 015929862; 3; 4; 2024-03-05; Aloitettu kielen vaihtoominaisuutta backendiin
 - 015929862; 3; 3; 2024-03-06; Alustava versio kielen vaihto ominaisuudesta valmis
-
+- 015929862; 3; 4; 2024-03-11; Alustava versio kielen vaihto ominaisuudesta frontti puolelle
+- 015929862; 3; 4; 2024-03-12; Alustava versio kielen vaihto ominaisuudesta frontti puolelle valmis
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
 - ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
