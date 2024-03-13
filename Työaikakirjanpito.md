@@ -71,6 +71,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 3; 7; 2024-02-27; Reseptien muuttamisominaisuuden tekemistä, debuggausta ja konsultointia.
 - 015072926; 3; 6; 2024-02-28; Reseptien muuttamisominaisuuden jatko, debuggaus ja vertaisarviointi.
 - 015072926; 3; 3; 2024-03-01; Välidemo.
+- 015072926; 3; 5; 2024-03-12; Bugien korjailua, UI siistimistä.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
