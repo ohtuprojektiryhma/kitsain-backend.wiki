@@ -76,24 +76,28 @@
 
 ### Less of
 - Vähemmän copy pastea
--
 
 ## Sprint 3 Retro
 
 ### Start
-- 
+
+- Taskien estimointi (oikeasti tällä kertaa)
 
 ### Stop
 
 - 
 
 ### Continue
+
 - 
 
 ### More of
+
 - Muistiinpanoja tapaamisista -> paremmin tieto tapaamisessa käydyistä asioista muille tiimin jäsenille
+- Backlogin päivittämistä
 
 ### Less of
-- 
+
+- Demon valmistelun jättäminen viime tinkaan
 
 
