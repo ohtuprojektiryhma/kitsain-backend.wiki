@@ -137,6 +137,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 3; 5; 2024-03-12; Flutter ja iOS konffausta lisää, keskustelua authentikoinnista ja tulevasta asiakastapaamisesta, sekä backlogin karsimista ja päivitystä
 
+015263036; 3; 4; 2024-03-13; Bugien selvitystä ja korjausta, asiakastapaamiseen valmistelua, OpenShift säätöä
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
