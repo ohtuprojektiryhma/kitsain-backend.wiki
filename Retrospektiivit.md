@@ -89,12 +89,14 @@
 
 ### Continue
 
-- 
+- Koodin kommentointi (doc comments, linkki discordissa ohjeisiin)
 
 ### More of
 
 - Muistiinpanoja tapaamisista -> paremmin tieto tapaamisessa käydyistä asioista muille tiimin jäsenille
 - Backlogin päivittämistä
+- Oikeasti enemmän koodikatselmointeja, jotta muiden koodi ymmärretään
+- Parempaa keskustelua siitä mitä kukin tekee
 
 ### Less of
 
