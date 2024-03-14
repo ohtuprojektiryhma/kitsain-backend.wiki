@@ -243,4 +243,5 @@ yht 107h
 - 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä
 - 015328378; 3; 3.5; 2024-03-01; välidemo, lounas
 
-- 015328378; 3; 5; 2024-13-01; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
+- 015328378; 3; 5; 2024-03-13; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
+- 015328378; 3; 3.5; 2024-03-14; asiakastapaaminen, retro, taskien suunnittelua, google tasksiin perehtymistä
