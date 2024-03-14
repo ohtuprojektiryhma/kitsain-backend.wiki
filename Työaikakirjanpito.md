@@ -142,7 +142,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 3; 3; 2024-03-14; Asiakastapaaminen ja retro
 
-015263036; 4; 1; 2024-03-14; Daily
+015263036; 4; 3; 2024-03-14; Daily ja sen dokumentointi, OpenAI API:n vastauksien validointia ja promptin parannusta
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
