@@ -82,14 +82,16 @@
 ### Start
 
 - Taskien estimointi (oikeasti tällä kertaa)
+- Discord päivittely kun vaihtaa tehtävää
 
 ### Stop
 
-- 
+- Siiloutuminen
 
 ### Continue
 
 - Koodin kommentointi (doc comments, linkki discordissa ohjeisiin)
+- Daily viestit discordissa
 
 ### More of
 
@@ -97,9 +99,11 @@
 - Backlogin päivittämistä
 - Oikeasti enemmän koodikatselmointeja, jotta muiden koodi ymmärretään
 - Parempaa keskustelua siitä mitä kukin tekee
+- Hyvissä ajoin asiakastapaamisiin
 
 ### Less of
 
 - Demon valmistelun jättäminen viime tinkaan
+- Liian nopea mainiin pushaus
 
 
