@@ -34,3 +34,12 @@
 - tunin tiimille oikeuded backlogin näkemiseen ja toisinpäin
 - toiminnallisuus ennen UI:ta
 - seuraava tapaaminen 14.3 klo 11 livenä alustavasti
+
+# Tapaaminen 14.3
+## ohjelmakommentit
+- käyttäjäkohtainen autentikointi (rajat jokaiselle yksilölle, priorisointi ei korkea)
+- azure tutkitaan ensiviikolla
+## muut asiat
+- projekti tuotantoon/testattavaksi 
+- jatketaan ilmaiskrediiteillä
+- olisi kiva synkata hashattynä pantry ja reseptit google taskeihin
