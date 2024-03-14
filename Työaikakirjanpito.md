@@ -75,6 +75,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 3; 3; 2024-03-01; Välidemo.
 - 015072926; 3; 5; 2024-03-12; Bugien korjailua, UI siistimistä.
 - 015072926; 3; 6; 2024-03-13; Debuggausta, latausruutu reseptien muutokseen.
+- 015072926; 3; 5; 2024-03-14; Asiakastapaaminen, retro, google tasks tutkimusta.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
