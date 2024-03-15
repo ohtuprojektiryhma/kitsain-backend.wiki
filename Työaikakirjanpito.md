@@ -51,6 +51,10 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 3; 6; 2024-02-27; Uusien optional ingredients ja must have ingredients parikoodausta Kasperin kanssa, muiden auttamista ongelmissa, debuggausta, keskustelua käyttöliittymästä
 - 015476991; 3; 3; 2024-03-12; Koodin refaktorointia ja bugien fixausta, koodin luettavuuden parantamista
 - 015476991; 3; 6; 2024-03-13; Koodin kommentointia, bugien fixausta, refaktorointia
+- 015476991; 3; 2; 2024-03-14; Asiakaspalaveri, retrospektiivi
+- 015476991; 4; 2; 2024-03-14; Google taskeihin tutustumista
+- 015476991; 4; 3.5; 2024-03-15; Google taskeihin pantryn tallentamisen koodausta
+
 
 
 
