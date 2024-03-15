@@ -247,4 +247,5 @@ yht 107h
 - 015328378; 3; 3.5; 2024-03-01; välidemo, lounas
 
 - 015328378; 3; 5; 2024-03-13; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
-- 015328378; 3; 3.5; 2024-03-14; asiakastapaaminen, retro, taskien suunnittelua, google tasksiin perehtymistä
+- 015328378; 3; 1.5; 2024-03-14; asiakastapaaminen, retro
+- 015328378; 4; 2; 2024-03-14; taskien suunnittelua, google tasksiin perehtymistä
