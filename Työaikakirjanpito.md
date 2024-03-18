@@ -1,30 +1,30 @@
 Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyyy-mm-dd); mitä teit
 
 ### Tuupe
-- 014828935; 0; 4; 2024-01-15; alkutapaaminen
-- 014828935; 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
-- 014828935; 0; 2; 2024-01-23; asiakastapaaminen ja retro
-- 014828935; 1; 4; 2024-01-23; djangon ja flaskin tunkkaus
-- 014828935; 1; 4; 2024-01-24; toteutin reseptien muokkaustoiminnon, kirjoitin rest-api-dokumentaation
-- 014828935; 1; 6; 2024-01-29; koodin refaktorointia, docker-kuvan korjaus
-- 014828935; 1; 4; 2024-01-30; testit reseptien muokkaukselle, kubernetes/openshift opettelua ja opetusta
-- 014828935; 1; 5; 2024-02-01; asensin flutterin, sain edellisen kitsain-sovelluksen kääntymään, debuggasin aten postgresiä
-- 014828935; 1; 5; 2024-02-05; flutterin kääntämistä ja sen säätöä, debuggasin muiden flutteria ja openshiftiä
-- 014828935; 1; 3; 2024-02-07; asiakastapaaminen ja retro
-- 014828935; 2; 2; 2024-02-07; docker-koulutus muille ryhmäläisille
-- 014828935; 2; 5; 2024-02-08; flutterin kääntäminen debug-tilassa
-- 014828935; 2; 3; 2024-02-14; google-kirjautumisen konfigurointi flutterissa, koodin opettelua
-- 014828935; 2; 4; 2024-02-16; reseptien generointi sovelluksesta
-- 014828935; 2; 8; 2024-02-20; backendin refaktorointi ja koodikatselmointi
-- 014828935; 2; 2; 2024-02-22; asiakastapaaminen ja retro
-- 014828935; 3; 4; 2024-02-22; frontend tukemaan backendin refaktorointia
-- 014828935; 3; 3; 2024-02-28; keskustelua reseptien muokkaustoiminnosta, yritin tehdä vertaisarviointia ja epäonnistuin
-- 014828935; 3; 4; 2024-02-29; demon videoiden nauhoittamista, vertaisarviointi
-- 014828935; 3; 4; 2024-03-01; välidemo ja lounas
-- 014828935; 3; 5; 2024-03-12; gpt-promptin optimointia
-- 014828935; 3; 2; 2024-03-14; asiakastapaaminen ja retro
-- 014828935; 4; 7; 2024-03-14; backendin refaktorointi
-- 014828935; 4; 2; 2024-03-18; rate limitin korjaus ja testit
+- 0; 4; 2024-01-15; alkutapaaminen
+- 0; 6; 2024-01-16; backlogin ihmettely, koodin aloitus
+- 0; 2; 2024-01-23; asiakastapaaminen ja retro
+- 1; 4; 2024-01-23; djangon ja flaskin tunkkaus
+- 1; 4; 2024-01-24; toteutin reseptien muokkaustoiminnon, kirjoitin rest-api-dokumentaation
+- 1; 6; 2024-01-29; koodin refaktorointia, docker-kuvan korjaus
+- 1; 4; 2024-01-30; testit reseptien muokkaukselle, kubernetes/openshift opettelua ja opetusta
+- 1; 5; 2024-02-01; asensin flutterin, sain edellisen kitsain-sovelluksen kääntymään, debuggasin aten postgresiä
+- 1; 5; 2024-02-05; flutterin kääntämistä ja sen säätöä, debuggasin muiden flutteria ja openshiftiä
+- 1; 3; 2024-02-07; asiakastapaaminen ja retro
+- 2; 2; 2024-02-07; docker-koulutus muille ryhmäläisille
+- 2; 5; 2024-02-08; flutterin kääntäminen debug-tilassa
+- 2; 3; 2024-02-14; google-kirjautumisen konfigurointi flutterissa, koodin opettelua
+- 2; 4; 2024-02-16; reseptien generointi sovelluksesta
+- 2; 8; 2024-02-20; backendin refaktorointi ja koodikatselmointi
+- 2; 2; 2024-02-22; asiakastapaaminen ja retro
+- 3; 4; 2024-02-22; frontend tukemaan backendin refaktorointia
+- 3; 3; 2024-02-28; keskustelua reseptien muokkaustoiminnosta, yritin tehdä vertaisarviointia ja epäonnistuin
+- 3; 4; 2024-02-29; demon videoiden nauhoittamista, vertaisarviointi
+- 3; 4; 2024-03-01; välidemo ja lounas
+- 3; 5; 2024-03-12; gpt-promptin optimointia
+- 3; 2; 2024-03-14; asiakastapaaminen ja retro
+- 4; 7; 2024-03-14; backendin refaktorointi
+- 4; 2; 2024-03-18; rate limitin korjaus ja testit
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
