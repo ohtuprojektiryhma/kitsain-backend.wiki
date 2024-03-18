@@ -24,6 +24,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 014828935; 3; 5; 2024-03-12; gpt-promptin optimointia
 - 014828935; 3; 2; 2024-03-14; asiakastapaaminen ja retro
 - 014828935; 4; 7; 2024-03-14; backendin refaktorointi
+- 014828935; 4; 2; 2024-03-18; rate limitin korjaus ja testit
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
