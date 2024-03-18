@@ -151,6 +151,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 4; 3; 2024-03-14; Daily ja sen dokumentointi, OpenAI API:n vastauksien validointia ja promptin parannusta
 
+015263036; 4; 6; 2024-03-18; CI:n korjausta, promptin muodostaminen joustavasti, OpenAI API tutkimusta, huonojen reseptien dokumentointi
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
