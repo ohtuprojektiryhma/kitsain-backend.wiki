@@ -55,6 +55,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 3; 2; 2024-03-14; Asiakaspalaveri, retrospektiivi
 - 015476991; 4; 2; 2024-03-14; Google taskeihin tutustumista
 - 015476991; 4; 3.5; 2024-03-15; Google taskeihin pantryn tallentamisen koodausta
+- 015476991; 4; 6.5; 2024-03-15; Google taskien synkkaamista sovellukseen
 
 
 
