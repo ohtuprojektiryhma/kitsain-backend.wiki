@@ -217,6 +217,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 4; 1; 2024-03-02; vertaisarviointi loppuun
 - ; 4; 4.5; 2024-03-12; yleistä keskustelua autentikoinnista, promptista, toteutuksesta, sekalaista, jaettiin user storyja taskeihin ja alustettiin agenda
 - ; 4; 6; 2024-03-13; asiakastapaamiseen valmistautumista, UI-muutoksia, muuta korjailua + koodin siistimistä
+
+- ; 4; 5.5; 2024-03-18; rate limitin korjaus ja testit, yritin tehdä google taskin muuttamistoimintoa, ruokailu, tutustuin mitä käytiin retrossa ja asiakastapaamisessa, tutustuin koodiin ja vähän miten taskit toimii
 yht 107h
 
 ### Atte
