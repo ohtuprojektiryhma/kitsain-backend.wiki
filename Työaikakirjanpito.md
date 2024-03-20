@@ -274,3 +274,4 @@ yht 107h
 
 - 015328378; 4; 3; 2024-03-18; pantry itemeiden synkkaamista google tasksiin
 - 015328378; 4; 3; 2024-03-19; daily, startup-kurssin itseopiskelua, koodin esittelyä
+- 015328378; 4; 6; 2024-03-20; google tasks synkkauksen jatkamista
