@@ -162,6 +162,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 4; 4; 2024-03-19; Nopea Google Tasks API:in tutustuminen, OpenAI:n avoimeen evals kirjastoon tutustuminen ja tutkiminen, promptin testailua ja siihen perehdytystä
 
+015263036; 4; 5; 2024-03-20; Business lunch, backlogin refactorointi, prompt engineering lisätutkimus, promptin testaus ja päivitys
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
