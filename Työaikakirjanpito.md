@@ -58,6 +58,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 4; 3.5; 2024-03-15; Google taskeihin pantryn tallentamisen koodausta
 - 015476991; 4; 6.5; 2024-03-18; Google taskien synkkaamista sovellukseen
 - 015476991; 4; 4; 2024-03-19; Bugien fixaaminen, keskustelu ratkaisuista, muiden auttamista
+- 015476991; 4; 6; 2024-03-20; Reseptien poistaminen google taskseissa näkyy sovelluksessa, muiden auttamista ja keskustelua kehityksestä
+
 
 
 
