@@ -170,6 +170,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 4; 5; 2024-03-20; Business lunch, backlogin refactorointi, prompt engineering lisätutkimus, promptin testaus ja päivitys
 
+015263036; 4; 6; 2024-03-26; Promptin testailua ja sen parantamiseen liittyvää tutkimista etätyöskentelynä
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
