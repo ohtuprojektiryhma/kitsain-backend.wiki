@@ -285,3 +285,5 @@ yht 107h
 - 015328378; 4; 3; 2024-03-19; daily, startup-kurssin itseopiskelua, koodin esittelyä
 - 015328378; 4; 6; 2024-03-20; google tasks synkkauksen jatkamista
 - 015328378; 4; 3; 2024-03-21; edit toiminnallisuuden fiksailua
+
+- 015328378; 4; 2.5; 2024-03-26; loppuhiomista demoa varten, dokumentaation kirjoittelua
