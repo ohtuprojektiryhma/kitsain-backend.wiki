@@ -61,6 +61,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 4; 4; 2024-03-19; Bugien fixaaminen, keskustelu ratkaisuista, muiden auttamista
 - 015476991; 4; 6; 2024-03-20; Reseptien poistaminen google taskseissa näkyy sovelluksessa, muiden auttamista ja keskustelua kehityksestä
 - 015476991; 4; 6; 2024-03-25; Koodin refaktorointia ja testien korjausta
+- 015476991; 4; 2.5; 2024-03-26; Ohjelman manuaalitestausta sekä kommunikointia tiimin ja asiakkaan kanssa
+
 
 
 
