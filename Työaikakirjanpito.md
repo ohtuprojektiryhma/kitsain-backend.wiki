@@ -247,6 +247,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 4; 5; 2024-03-19; prompt engineering + testailua, daily, debuggausta
 - ; 4; 5; 2024-03-20; parikoodaten tasks editoinnin/poistamisen synkkausta
 - ; 4; 3.5; 2024-03-25; help page, ruokailu, säädin merge konfliktin kanssa
+- ; 4; 2; 2024-03-26;
+- ; 5; 7; 2024-03-27; asiakastapaaminen, ruokailu, 
 yht 107h
 
 ### Atte
