@@ -204,6 +204,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 4; 2024-03-12; Alustava versio kielen vaihto ominaisuudesta frontti puolelle valmis
 - 015929862; 3; 4; 2024-03-13; Flutter testeihin tutustumista
 - 015929862; 3; 4; 2024-03-14; Koodin refaktorointia testejä varten.
+- 015929862; 3; 5; 2024-03-25; Testejä kuntoon.
 
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
