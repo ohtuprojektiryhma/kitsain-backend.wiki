@@ -110,20 +110,22 @@
 
 ### Start
 
-- 
+- Discord päivittelty kanavalla tehtävää vaihtaessa, kun on joku tekemässä etätöitä
 
 ### Stop
 
-- Discord päivittelty kanavalla tehtävää vaihtaessa, koska ei koettu hyödylliseksi
+- 
 
 ### Continue
 
 - Taskien estimointi kokeilumielessä, hyödyt vielä epäselvät
 - Uuden backlogin hyödyntäminen
+- Parikoodaus
 
 ### More of
 
-- 
+- Lisää discord päivityksiä siitä mitä ollaan tehty
+- Backlog päivityksiä
 
 ### Less of
 
