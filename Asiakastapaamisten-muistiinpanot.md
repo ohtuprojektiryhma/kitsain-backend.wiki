@@ -43,3 +43,8 @@
 - projekti tuotantoon/testattavaksi 
 - jatketaan ilmaiskrediiteillä
 - olisi kiva synkata hashattynä pantry ja reseptit google taskeihin
+
+# Tapaaminen 27.3.
+## Ohjelmakommentit
+
+## Muut asiat
