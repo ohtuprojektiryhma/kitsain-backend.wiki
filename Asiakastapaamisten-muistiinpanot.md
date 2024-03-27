@@ -46,5 +46,18 @@
 
 # Tapaaminen 27.3.
 ## Ohjelmakommentit
-
+- Hakee useamman reseptin tarjolle kerralla
+- Realm tietokanta pidetään
+- Kun lisää uuden pantry itemin "other" kategoria olisi defaultina
+- Palaute kenttiä/lomakkeita joka paikkaan
+- Mahdollisuus muuttaa reseptejä käsin
+- Reseptit ei poistu kun merkitään done google tasksissa
+- Lisätään määrät pantryyn
 ## Muut asiat
+- Erillinen azure tapaaminen robinin ja muutaman ryhmäläisen kanssa
+## Tuni palaveri
+- Azure eka meille sitten Tunille
+- Palaveri tunilaisten kanssa pe 5.4. kl. 12 ->
+- Forkki mergeys
+- Reseptejä tarjotaan suoraan some puolelle
+
