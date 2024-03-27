@@ -106,4 +106,25 @@
 - Demon valmistelun jättäminen viime tinkaan
 - Liian nopea mainiin pushaus
 
+## Sprint 4 Retro
 
+### Start
+
+- 
+
+### Stop
+
+- Discord päivittelty kanavalla tehtävää vaihtaessa, koska ei koettu hyödylliseksi
+
+### Continue
+
+- Taskien estimointi kokeilumielessä, hyödyt vielä epäselvät
+- Uuden backlogin hyödyntäminen
+
+### More of
+
+- 
+
+### Less of
+
+- 
