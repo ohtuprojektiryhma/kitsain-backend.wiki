@@ -27,6 +27,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 4; 2; 2024-03-18; rate limitin korjaus ja testit
 - 4; 3; 2024-03-20; frontendin reseptin refaktorointi
 - 4; 1; 2024-03-26; google tasksin tutkintaa
+- 4; 2; 2024-03-27; asiakastapaaminen ja retro
+- 5; 1; 2024-03-27; sprint planning
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
