@@ -307,4 +307,6 @@ yht 107h
 
 - 015328378; 4; 2.5; 2024-03-26; loppuhiomista demoa varten, dokumentaation kirjoittelua
 - 015328378; 4; 3; 2024-03-27; asiakastapaaminen, retro
-- 015328378; 5; 4; 2024-03-27; sprint planning, raaka-aineidemäärien lisäämisen toteuttamista frontendiin ja google taskseihin  
+- 015328378; 5; 4; 2024-03-27; sprint planning, raaka-aineiden määrien lisäämisen toteuttamista frontendiin ja google taskseihin
+
+- 015328378; 5; 2.5; 2024-04-04; amount-valuen hiomista
