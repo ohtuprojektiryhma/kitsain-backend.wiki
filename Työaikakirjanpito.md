@@ -310,3 +310,4 @@ yht 107h
 - 015328378; 5; 4; 2024-03-27; sprint planning, raaka-aineiden määrien lisäämisen toteuttamista frontendiin ja google taskseihin
 
 - 015328378; 5; 2.5; 2024-04-04; amount-valuen hiomista
+- 015328378; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua
