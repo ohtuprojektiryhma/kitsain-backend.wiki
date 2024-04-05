@@ -68,7 +68,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 4; 2.5; 2024-03-27; Asiakastapaaminen ja retro
 - 015476991; 5; 4.5; 2024-03-27; Integraatiotestin aloitusta ja muiden auttamista
 - 015476991; 5; 5; 2024-04-04; Uusia integraatiotestejä, bugien löytämistä, pantry ja reseptien merkkaaminen valmiiksi Google taskseissä ei poista niitä sovelluksesta, muiden auttamista
-
+- 015476991; 5; 2; 2024-04-05; Uusien testien kirjoittamista
 
 
 
