@@ -31,6 +31,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 5; 1; 2024-03-27; sprint planning
 - 5; 3; 2024-04-04; tunin haaran mergeäminen, mergepalaverin valmistelu
 - 5; 2; 2024-04-05; tunin haaran mergeäminen
+- 5; 1; 2024-04-08; CI:n debuggaus
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
