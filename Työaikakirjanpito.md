@@ -220,7 +220,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 5; 2024-03-25; Testejä kuntoon.
 - 015929862; 4; 5; 2024-03-27; Asiakastapaaminen, sprintplanning, retro ja Frontend CI aloitus
 - 015929862; 4; 3; 2024-04-04; CI jatkuu
-- 015929862; 4; 3; 2024-04-04; CI + merge palaveri tunin kanssa
+- 015929862; 4; 3; 2024-04-05; CI + merge palaveri tunin kanssa
+- 015929862; 4; 5; 2024-04-08; CI valmiiksi + feedbackform
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
 - ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
