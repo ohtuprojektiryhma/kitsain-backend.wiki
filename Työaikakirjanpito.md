@@ -275,6 +275,7 @@ yht 107h
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
+- 015328379; 0; 11; 2024-01-16; sairaslomatunnit
 
 - 015328379; 0; 5; 2024-01-22; konfigurointi, backendin tutkiminen
 - 015328379; 0; 1.5; 2024-01-23; asiakastapaaminen, retrospektiivi
