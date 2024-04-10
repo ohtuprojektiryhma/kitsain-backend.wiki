@@ -1,9 +1,9 @@
 
 Loppudemo
 
-Esitellään mitä ollaan tehty sitten viime demon. 
+Esitellään mitä ollaan tehty sitten viime demon. 2min
 
-Yhdistettiin nyt TUNIn tiimin kanssa ja he ovat luoneet feed-välilehden. 2min
+Yhdistettiin nyt TUNIn tiimin kanssa ja he ovat luoneet feed-välilehden. 
 diat per toiminto (voidaan yhdistää toimintoja samaan diaan ajan säästämiseksi). 1. google tasksiin synkkaaminen koska näin voidaan käyttää kitsainia eri laitteilla (lisääminen, poistaminen, editointi, synkattiin expired date googlen due daten kanssa) 2. Lisättiin ruoka-aineille määrät joita reseptingeneroija voi hyödyntää 3. Reseptin kielen voi muuttaa ja voidaan pyytää useita reseptejä tarvittaessa, 4. paranneltiin openai promptia jotta saataisiin laadukkaampia reseptejä jotka noudattavat pyyntöä.
 
 Käytetyt teknologiat: 30sec
