@@ -72,7 +72,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 5; 5; 2024-04-04; Uusia integraatiotestejä, bugien löytämistä, pantry ja reseptien merkkaaminen valmiiksi Google taskseissä ei poista niitä sovelluksesta, muiden auttamista
 - 015476991; 5; 2; 2024-04-05; Uusien testien kirjoittamista
 - 015476991; 5; 6.5; 2024-04-09; Refresh toiminallisuus, kun pyydetään montaa reseptiä niin valintalomakkeen luontia, auttamista, frontend reseptien manuaalimuuttamista,
-- 015476991; 5; 4??; 2024-04-10; Valintalomakkeen viimeistely, koodin kommentointia
+- 015476991; 5; 5; 2024-04-10; Valintalomakkeen viimeistely, koodin kommentointia
 
 
 
