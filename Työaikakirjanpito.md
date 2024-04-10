@@ -279,54 +279,53 @@ yht 107h
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
-- 015328379; 0; 11; 2024-01-16; sairaslomatunnit
 
 - 015328379; 0; 5; 2024-01-22; konfigurointi, backendin tutkiminen
 - 015328379; 0; 1.5; 2024-01-23; asiakastapaaminen, retrospektiivi
 - 015328379; 1; 2; 2024-01-23; djangon opiskelua
 - 015328379; 1; 5; 2024-01-24; väliaikaisen frontendin kehittelyä
-- 015328379; 1; 2; 2024-01-25; koodiin tutustumista ja sen siivousta
+- 015328379; 1; 2; 2024-01-25; koodiin tutustumista ja sen siivousta (=15h)
 
 - 015328379; 1; 3; 2024-01-29; frontendin kehittelyä
 - 015328379; 1; 5; 2024-01-31; entities-tiedosto, frontendin kehittelyä
 - 015328379; 1; 4.5; 2024-02-01; flutteriin perehtymistä, postgresql ihmettelyä
-- 015328379; 1; 2.5; 2024-02-02; flutteriin ja dartiin perehtymistä
+- 015328379; 1; 2.5; 2024-02-02; flutteriin ja dartiin perehtymistä (=15h)
 
 - 015328378; 1; 3; 2024-02-05; lisää postgresql ihmettelyä, frontendin kehitystä
 - 015328378; 1; 6; 2024-02-06; frontendin saattaminen demokuntoon, jatkokehityskeskustelua, openshiftiin tutustumista
 - 015328378; 1; 3; 2024-02-07; asiakastapaaminen, retro
-- 015328378; 2; 3; 2024-02-07; flutteriin perehtymistä, dockerin opettelua
+- 015328378; 2; 3; 2024-02-07; flutteriin perehtymistä, dockerin opettelua (=15h)
 
 - 015328378; 2; 3; 2024-02-12; flutter-debuggausta
 - 015328378; 2; 6; 2024-02-13; flutter-debuggausta, fine tuningiin perehtymistä
-- 015328378; 2; 6; 2024-02-14; käyttiksen asentamista, flutter-säätöä
+- 015328378; 2; 6; 2024-02-14; käyttiksen asentamista, flutter-säätöä (=15h)
 
 - 015328378; 2; 3; 2024-02-19; sovellukseen perehtymistä, flutter-tutoriaalin tekoa
 - 015328378; 2; 6; 2024-02-20; fronttiin perehtymistä, reseptikorttien muokkausta
 - 015328378; 2; 2.5; 2024-02-21; finetuningia ja sen testailua, asiakastapaamisen suunnittelua
 - 015328378; 2; 3; 2024-02-22; asiakastapaaminen, retro
-- 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
+- 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua (=15h)
 
 - 015328378; 3; 3; 2024-02-26; frontendin debuggailua
 - 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
 - 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä
-- 015328378; 3; 3.5; 2024-03-01; välidemo, lounas
+- 015328378; 3; 3.5; 2024-03-01; välidemo, lounas (=15,5h)
 
 - 015328378; 3; 5; 2024-03-13; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
 - 015328378; 3; 1.5; 2024-03-14; asiakastapaaminen, retro
 - 015328378; 4; 2; 2024-03-14; taskien suunnittelua, google tasksiin perehtymistä
-- 015328378; 4; 5; 2024-03-15; pantry itemeiden synkkaaminen google tasksiin aloittelu
+- 015328378; 4; 5; 2024-03-15; pantry itemeiden synkkaaminen google tasksiin aloittelu (=13,5h)
 
 - 015328378; 4; 3; 2024-03-18; pantry itemeiden synkkaamista google tasksiin
 - 015328378; 4; 3; 2024-03-19; daily, startup-kurssin itseopiskelua, koodin esittelyä
 - 015328378; 4; 6; 2024-03-20; google tasks synkkauksen jatkamista
-- 015328378; 4; 3; 2024-03-21; edit toiminnallisuuden fiksailua
+- 015328378; 4; 3; 2024-03-21; edit toiminnallisuuden fiksailua (=15h)
 
 - 015328378; 4; 2.5; 2024-03-26; loppuhiomista demoa varten, dokumentaation kirjoittelua
 - 015328378; 4; 3; 2024-03-27; asiakastapaaminen, retro
 - 015328378; 5; 4; 2024-03-27; sprint planning, raaka-aineiden määrien lisäämisen toteuttamista frontendiin ja google taskseihin
 - 015328378; 5; 2.5; 2024-04-04; amount-valuen hiomista
-- 015328378; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua
+- 015328378; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua (=15h)
 
 - 015328378; 5; 4; 2024-04-08; tasks-synkkaamisen parantelua
 - 015328378; 5; 6; 2024-04-10; tasks-synkkaamisen parantelua
