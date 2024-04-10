@@ -326,3 +326,4 @@ yht 107h
 - 015328378; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua
 
 - 015328378; 5; 4; 2024-04-08; tasks-synkkaamisen parantelua
+- 015328378; 5; 6; 2024-04-10; tasks-synkkaamisen parantelua
