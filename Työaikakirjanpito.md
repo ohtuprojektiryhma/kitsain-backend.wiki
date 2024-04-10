@@ -106,6 +106,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 4; 6; 2024-03-21; Reseptit/tasks integroinnin parantelu, google token ihmettely.
 - 015072926; 4; 5; 2024-03-26; Google login timeout-ihmettely, tietojen tyhjennys asetuksiin.
 - 015072926; 5; 5; 2024-03-27; Asiakastapaaminen, retro, asetussivu, debuggaus.
+- 015072926; 5; 7; 2024-04-09; Debuggaus,shopping-itemin ihmettely, shopping list sivun säätö, apustelu.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
