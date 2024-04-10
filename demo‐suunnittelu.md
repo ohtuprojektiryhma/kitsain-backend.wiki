@@ -15,7 +15,7 @@ kuvaaja: Santeri, Iris
 
 1. Asiakas on opiskelija, hänellä on kiire koululle ja hän pyytää eväsreseptiä Kitsainilta. (esitellään perustoiminnot: reseptingenerointi) (Tai jos toteutettu ad hoc reseptin generointi).
 2. Ruotsinkielinen opiskelija järjestää juhlat ja ei ole varma mitä haluaa tehdä ja pyytää useampaa reseptiä joista hän pystyy valitsemaan parhaimman kuuloisen. Hän kuitenkin huomaa että resepti tarvitsee lisää suolaa. Hän editoi reseptiä käsin ja tallentaa sen.  
-3. Opiskelija tulee kaupasta ruokakassin kanssa, hän lisää kitsain sovellukseen kassin sisällön, seuraavana päivänä hän saa ilmoituksen google tasksista että maito on vanhentumassa. Tämän jälkeen hän suuntaa kitsain sovellukseen ja generoi reseptin jossa hän käyttää vanhentuneen maidon pois. Generoinnin jälkeen hän tarkastelee reseptiä google tasksissa (kerrotaan että editoinnit synkkaa automaattisesti).
+3. Opiskelija tulee kaupasta ruokakassin kanssa, hän lisää kitsain sovellukseen kassin sisällön, seuraavana päivänä hän saa ilmoituksen google tasksista että maito on vanhentumassa. Tämän jälkeen hän suuntaa kitsain sovellukseen ja generoi reseptin jossa hän käyttää vanhentuneen maidon pois. Generoinnin jälkeen hän tarkastelee reseptiä google tasksissa (kerrotaan että editoinnit ja poistamiset synkkaa automaattisesti).
 
 Mitä ollaan opittu? 1min
 - ryhmätyö, flutter, dart, autenttista asiakastapaamiskokemusta, samoja kun jo välidemossa.
