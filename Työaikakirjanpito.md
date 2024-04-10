@@ -273,6 +273,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 5; 7; 2024-03-27; asiakastapaaminen, ruokailu, retro, sprint planning/review, monet reseptit -storyn aloittaminen + muuta säätöä
 
 - ; 5; 6.5; 2024-04-9; user task: käyttäjä voi muokata reseptejä
+- ; 5; 5.5; 2024-04-10; edit-funktio, demon suunnittelua, ruokailu, daily
 
 yht 107h
 
