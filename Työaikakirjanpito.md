@@ -191,7 +191,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 5; 5; 2024-03-27; Sprint planning, backend muutoksia pantry määrien ja useiden reseptien generointia varten
 
-015263036; 5; 5; 2024-04-09; Git konffausta, frontend muutoksia pari koodaten, jotta toimii backendin kanssa, testien korjailua
+015263036; 5; 5; 2024-04-09; Git konffausta, frontend muutoksia parikoodaten, jotta toimii backendin kanssa, testien korjailua
+
+015263036; 5; 4; 2024-04-10; Bugi korjausta, loppudemon suunnittelua ja siihen liittyvää tutkimusta
 
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
