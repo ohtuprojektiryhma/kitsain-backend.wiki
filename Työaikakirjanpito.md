@@ -230,6 +230,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 4; 3; 2024-04-05; CI + merge palaveri tunin kanssa
 - 015929862; 4; 5; 2024-04-08; CI valmiiksi + feedbackform
 - 015929862; 4; 5; 2024-04-09; Git konffausta, frontend muutoksia, jotta toimii backendin kanssa, testien korjailua, Pari koodausta
+- 015929862; 4; 5; 2024-04-10; Loppudemon suunnittelua, palaute toiminnon loppuun hiominen
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
 - ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
