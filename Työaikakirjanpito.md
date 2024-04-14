@@ -279,6 +279,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 - ; 5; 6.5; 2024-04-9; user task: käyttäjä voi muokata reseptejä
 - ; 5; 5.5; 2024-04-10; edit-funktio, demon suunnittelua, ruokailu, daily
+- ; 5; 2; 2024-04-11; debuggaus
 
 yht 107h
 
