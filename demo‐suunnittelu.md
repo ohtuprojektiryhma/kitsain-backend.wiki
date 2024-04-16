@@ -1,5 +1,17 @@
 
-Loppudemo
+# Loppudemo
+
+## Ideoita/ajatuksia demon toteukseen liittyen
+
+- Halutaanko että videon tunnelma on enemmän mainos, meemi, esitelmä vai vlogi?
+- Varataan video studio DK118 editointia/äänitystä varten?
+- Call to action lopussa, missä voidaan mahdollisesti kertoa milloin sovellusta on voi kokeilla
+- Oletetaanko että katsojat ovat nähneet välidemon? Jos oletetaan näin, niin voidaan olla korostamatta jo näytettyjä toimintoja.
+- Korostetaan sopivassa määrin käyttäjän saavaa hyötyä sovelluksesta, ja ongelmia minkä sovellus ratkaisee
+
+### Avauskohtaus (~30s)
+
+
 
 Esitellään mitä ollaan tehty sitten viime demon. 2min
 
