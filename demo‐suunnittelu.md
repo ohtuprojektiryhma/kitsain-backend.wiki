@@ -31,7 +31,7 @@ _Käsikirjoitus:_
 - Voisi luoda suuntaa antavan diagrammin, josta näkee käytetyt teknologiat ja missä sovelluksen osassa ne ovat käytössä
 
 - Visuaalinen osa:
-  - Kartta teknologioista taustalla ja mahdollisesti aputeksiä diojen muodossa, tai lyhyitä teknologioihin liittyviä clippejä
+  - Kartta teknologioista taustalla ja mahdollisesti aputekstiä diojen muodossa, tai lyhyitä teknologioihin liittyviä clippejä
 
 _Käsikirjoitus:_
 
@@ -40,6 +40,12 @@ _Käsikirjoitus:_
 **Tuni:n 2023 Ohtuprojektin myötä luotiin Kitsain-sovelluksen MVP-version käyttäen Flutteria, ja olemme jatkaneet sen kehittämistä yhteistyössä Tuni:n vuoden 2024 Ohtuprojektin tiimin kanssa. Tähän alkuperäiseen sovellukseen lisäsimme reseptin generointi toiminnon, ja Tuni:n 2024 tiimi some feedin. Sovelluksemme, joka on rakennettu Flutterilla, kommunikoi Pythonilla ja Flask-kirjastolla toteutetun backend-palvelimemme kanssa sekä yhdistyy Google Tasksin API:in. Tämä mahdollistaa ostoslistojen, ruokakomeron sisällön ja reseptien synkronoinnin suoraan käyttäjän Google Tasks -sovellukseen, mikä tekee sovelluksestamme entistä käyttäjäystävällisemmän.**
 
 **Backendimme, joka on toteutettu Pythonilla ja Flaskilla, mahdollistaa kommunikoinnin OpenAI:n API:n kanssa. Tämä API antaa pääsyn laajaan kielimalliin, jota hyödynnämme reseptien automaattisessa luomisessa. Backend-palvelintamme isännöimme RedHatin OpenShift-alustalla.**
+
+### Käyttöskenaariot (~5 min)
+
+- Kuvataan monipuolisia ja realistisia käyttötarkoituksia, joissa seurataan kaavaa: Ongelma ilmaantuu -> sovelluksen toiminnallisuus ratkaisee tai auttaa ongelman ratkaisussa, korostaen ruokahävikkiin liittyviä ongelmia
+- Visuaalinen osa:
+  - 
 
 Yhdistettiin nyt TUNIn tiimin kanssa ja he ovat luoneet feed-välilehden.
 diat per toiminto (voidaan yhdistää toimintoja samaan diaan ajan säästämiseksi). 1. google tasksiin synkkaaminen koska näin voidaan käyttää kitsainia eri laitteilla (lisääminen, poistaminen, editointi, synkattiin expired date googlen due daten kanssa) 2. Lisättiin ruoka-aineille määrät joita reseptingeneroija voi hyödyntää 3. Reseptin kielen voi muuttaa ja voidaan pyytää useita reseptejä tarvittaessa, 4. paranneltiin openai promptia jotta saataisiin laadukkaampia reseptejä jotka noudattavat pyyntöä.
