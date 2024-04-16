@@ -197,6 +197,10 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 5; 4; 2024-04-10; Bugi korjausta, loppudemon suunnittelua ja siihen liittyvää tutkimusta
 
+015263036; 5; 3; 2024-04-15; Loppudemon suunnittelua ja kuvausvarusteiden valmistelua
+
+015263036; 5; 5.5; 2024-04-16; Loppudemon kässärin kirjoittamista, CI-selvittelyä
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
