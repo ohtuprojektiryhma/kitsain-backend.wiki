@@ -5,12 +5,20 @@
 
 - Halutaanko että videon tunnelma on enemmän mainos, meemi, esitelmä vai vlogi?
 - Varataan video studio DK118 editointia/äänitystä varten?
-- Call to action lopussa, missä voidaan mahdollisesti kertoa milloin sovellusta on voi kokeilla
+- Call to action lopussa, missä voidaan mahdollisesti kertoa milloin sovellusta voi kokeilla
 - Oletetaanko että katsojat ovat nähneet välidemon? Jos oletetaan näin, niin voidaan olla korostamatta jo näytettyjä toimintoja.
-- Korostetaan sopivassa määrin käyttäjän saavaa hyötyä sovelluksesta, ja ongelmia minkä sovellus ratkaisee
+- Korostetaan sopivassa määrin käyttäjän saavaa hyötyä sovelluksesta, eli ongelmia minkä sovellus ratkaisee
 
 ### Avauskohtaus (~30s)
+<img src="https://github.com/ohtuprojektiryhma/kitsain-backend/blob/main/pictures/kitsain_opening_image.webp" alt="opening scene image, with text saying kitsas, kitsaampi, kitsain" width="400"/>
 
+- Esitellään asiakas ja sovellus tiivistetysti korkealla tasolla
+- Visuaalinen osa:
+  - Kuva taustalla tai slideshow niin kuin välidemossa, ehkä jokin yksinkertainen animaatio
+
+Käsikirjoitus:
+
+Tervetuloa tutustumaan Kitsain-sovellukseen, älykkääseen keittiökumppaniisi, joka auttaa sinua vähentämään ruokahävikkiä, hallinnoimaan ruokakomeroasi ja suosittelemalla inspiroivia reseptejä sen sisällön perusteella.
 
 
 Esitellään mitä ollaan tehty sitten viime demon. 2min
