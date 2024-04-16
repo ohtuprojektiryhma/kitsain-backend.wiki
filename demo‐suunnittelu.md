@@ -16,15 +16,28 @@
 - Visuaalinen osa:
   - Kuva taustalla tai slideshow niin kuin välidemossa, ehkä jokin yksinkertainen animaatio
 
-Käsikirjoitus:
+_Käsikirjoitus:_
 
-Tervetuloa tutustumaan Kitsain-sovellukseen, älykkääseen keittiökumppaniisi, joka auttaa sinua vähentämään ruokahävikkiä, hallinnoimaan ruokakomeroasi ja suosittelemalla inspiroivia reseptejä sen sisällön perusteella.
+**Tervetuloa tutustumaan Kitsain-sovellukseen, älykkääseen keittiökumppaniisi, joka auttaa sinua vähentämään ruokahävikkiä, hallinnoimaan ruokakomeroasi ja suosittelemalla inspiroivia reseptejä sen sisällön perusteella.**
 
-Ruokahävikki on globaali ongelma, joka vaikuttaa niin ympäristöömme kuin talouteemmekin. Kitsain on suunniteltu torjumaan tätä ongelmaa tarjoamalla helppokäyttöisiä työkaluja ruokavarastosi tehokkaaseen hallintaan ja hyödyntämiseen.
+**Ruokahävikki on globaali ongelma, joka vaikuttaa niin ympäristöömme kuin talouteemmekin. Kitsain on suunniteltu torjumaan tätä ongelmaa tarjoamalla helppokäyttöisiä työkaluja ruokavarastosi tehokkaaseen hallintaan ja hyödyntämiseen.**
 
 ### Teknologioiden esittely (~1-2 min)
 
+<img src="https://github.com/ohtuprojektiryhma/kitsain-backend/blob/main/pictures/teknologia_kartta.webp" alt="tech chart" width="400"/>
 
+- Tuodaan loppudemon ohjeiden mukaan esille käytetyt teknologiat, samalla tulee esille mitä ollaan tehty myös
+- Jos oletetaan että katsojat ovat nähneet välidemon, niin voidaan käydä läpi nopeamminkin
+- Voisi luoda suuntaa antavan diagrammin, josta näkee käytetyt teknologiat ja missä sovelluksen osassa ne ovat käytössä
+
+- Visuaalinen osa:
+  - Kartta teknologioista taustalla ja mahdollisesti aputeksiä diojen muodossa, tai lyhyitä teknologhin liittyviä clippejä
+
+_Käsikirjoitus:_
+
+**Katsotaan seuraavaksi minkä teknologioden avulla Kitsain sovellus on rakennettu.**
+
+**Tuni:n Ohtuprojektin 2023 MVP versio Kitsain sovelluksesta rakennettiin Flutterilla ja jatkoimme tämän sovelluksen kehitystä yhdessä Tuni:n 2024 Ohtuprojektin tiimin kanssa**
 
 Esitellään mitä ollaan tehty sitten viime demon. 2min
 
