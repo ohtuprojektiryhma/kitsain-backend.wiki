@@ -347,4 +347,7 @@ yht 107h
 
 - 015328378; 5; 4; 2024-04-08; tasks-synkkaamisen parantelua
 - 015328378; 5; 6; 2024-04-10; tasks-synkkaamisen parantelua
-- 015328378; 5; 4; 2024-04-10; tasks-synkkaamisen parantelua, promptin hiomista (=14h)
+- 015328378; 5; 4; 2024-04-11; tasks-synkkaamisen parantelua, promptin hiomista (=14h)
+
+- 015328378; 5; 2.5; 2024-04-17; asiakastapaaminen, retro
+- 015328378; 6; 5; 2024-04-17; sprint planning, azure-palaverin suunnittelu, azure-palaveri
