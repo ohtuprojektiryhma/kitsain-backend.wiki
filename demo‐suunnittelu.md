@@ -4,7 +4,7 @@
 ## Ideoita/ajatuksia demon toteukseen liittyen
 
 - Halutaanko että videon tunnelma on enemmän mainos, meemi, esitelmä vai vlogi?
-- Varataan video studio DK118 editointia/äänitystä varten?
+- Varataan video studio DK118 editointia/äänitystä varten? (Oodi myös vaihtoehto)
 - Call to action lopussa, missä voidaan mahdollisesti kertoa milloin sovellusta voi kokeilla
 - Oletetaanko että katsojat ovat nähneet välidemon? Jos oletetaan näin, niin voidaan olla korostamatta jo näytettyjä toimintoja.
 - Korostetaan sopivassa määrin käyttäjän saavaa hyötyä sovelluksesta, eli ongelmia minkä sovellus ratkaisee
@@ -41,9 +41,16 @@ _Käsikirjoitus:_
 
 **Backendimme, joka on toteutettu Pythonilla ja Flaskilla, mahdollistaa kommunikoinnin OpenAI:n API:n kanssa. Tämä API antaa pääsyn laajaan kielimalliin, jota hyödynnämme reseptien automaattisessa luomisessa. Backend-palvelintamme isännöimme RedHatin OpenShift-alustalla.**
 
-### Käyttöskenaariot (~5 min)
+### Käyttöskenaariot (~5 min ja 2 käyttöskenaariota)
 
 - Kuvataan monipuolisia ja realistisia käyttötarkoituksia, joissa seurataan kaavaa: Ongelma ilmaantuu -> sovelluksen toiminnallisuus ratkaisee tai auttaa ongelman ratkaisussa, korostaen ruokahävikkiin liittyviä ongelmia
+
+- Yksi pidempi 
+- Toinen kuvaa kielen ja monen reseptin generoinnin
+
+1. Kuvaus uuden käyttäjän kokemuksesta sovelluksen kanssa, jossa ilmenee useita eri toiminnallisuuksia, pidemmän tarinan kautta
+
+2. Ruotsinkielinen opiskelija järjestää juhlat ja ei ole varma mitä haluaa tehdä ja pyytää useampaa reseptiä joista hän pystyy valitsemaan parhaimman kuuloisen. Hän kuitenkin huomaa että resepti tarvitsee lisää suolaa. Hän editoi reseptiä käsin ja tallentaa sen.
 
 - Visuaalinen osa:
   - Esitellään tilanteen tausta, joko dian tekstin ja havainnoivan kuvan avulla, mahdollisesti yksinkertaisella animaatiolla
