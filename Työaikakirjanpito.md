@@ -204,6 +204,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 5; 5.5; 2024-04-16; Loppudemon kässärin kirjoittamista, CI-selvittelyä
 
+015263036; 5; 3.5; 2024-04-17; Asiakastapaaminen, retro, sprint planning ja loppudemo suunnittelua
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
