@@ -130,3 +130,26 @@
 ### Less of
 
 - 
+
+## Sprint 5 Retro
+
+### Start
+
+- Viikon alussa ilmoitus minä päivinä tulee luolaan
+
+### Stop
+
+- Taskien estimointi
+- Discord päivittelty kanavalla tehtävää vaihtaessa, kun on joku tekemässä etätöitä
+
+### Continue
+
+- Backlog päivittely
+
+### More of
+
+- Backlog päivitykset ajankohtaisemmaksi
+
+### Less of
+
+- 
