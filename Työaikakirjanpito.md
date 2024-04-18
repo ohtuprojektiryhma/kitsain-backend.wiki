@@ -354,3 +354,4 @@ yht 107h
 
 - 015328378; 5; 2.5; 2024-04-17; asiakastapaaminen, retro
 - 015328378; 6; 5; 2024-04-17; sprint planning, azure-palaverin suunnittelu, azure-palaveri
+- 015328378; 6; 1.5; 2024-04-18; debuggausta, ruokailu
