@@ -208,6 +208,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 5; 3.5; 2024-04-17; Asiakastapaaminen, retro, sprint planning ja loppudemo suunnittelua
 
+015263036; 6; 4; 2024-04-18; Reseptien estimoinnin lisääminen backendiin, loppudemon suunnittelua ja kuvausta
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
