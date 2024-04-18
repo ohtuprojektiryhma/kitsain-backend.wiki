@@ -50,6 +50,10 @@ _Käsikirjoitus:_
 
 1. Kuvaus uuden käyttäjän kokemuksesta sovelluksen kanssa, jossa ilmenee useita eri toiminnallisuuksia, pidemmän tarinan kautta
 
+"Screenplay"
+
+
+
 2. Ruotsinkielinen opiskelija järjestää juhlat ja ei ole varma mitä haluaa tehdä ja pyytää useampaa reseptiä joista hän pystyy valitsemaan parhaimman kuuloisen. Hän kuitenkin huomaa että resepti tarvitsee lisää suolaa. Hän editoi reseptiä käsin ja tallentaa sen.
 
 - Visuaalinen osa:
