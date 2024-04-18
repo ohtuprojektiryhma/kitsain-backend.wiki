@@ -246,6 +246,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 4; 5; 2024-04-08; CI valmiiksi + feedbackform
 - 015929862; 4; 5; 2024-04-09; Git konffausta, frontend muutoksia, jotta toimii backendin kanssa, testien korjailua, Pari koodausta
 - 015929862; 4; 5; 2024-04-10; Loppudemon suunnittelua, palaute toiminnon loppuun hiominen
+- 015929862; 4; 1; 2024-04-16; CI debuggausta ja asiakastapaamiseen valmistautumista
+- 015929862; 4; 5; 2024-04-17; Loppudemon suunnittelua, asiakastapaaminen, retro ja sprintplanning
+
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
 - ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
