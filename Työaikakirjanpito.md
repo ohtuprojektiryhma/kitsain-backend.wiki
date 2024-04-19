@@ -240,17 +240,18 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 3; 4; 2024-03-11; Alustava versio kielen vaihto ominaisuudesta frontti puolelle
 - 015929862; 3; 4; 2024-03-12; Alustava versio kielen vaihto ominaisuudesta frontti puolelle valmis
 - 015929862; 3; 4; 2024-03-13; Flutter testeihin tutustumista
-- 015929862; 3; 4; 2024-03-14; Koodin refaktorointia testejä varten.
-- 015929862; 3; 5; 2024-03-25; Testejä kuntoon.
-- 015929862; 4; 5; 2024-03-27; Asiakastapaaminen, sprintplanning, retro ja Frontend CI aloitus
-- 015929862; 4; 3; 2024-04-04; CI jatkuu
-- 015929862; 4; 3; 2024-04-05; CI + merge palaveri tunin kanssa
-- 015929862; 4; 5; 2024-04-08; CI valmiiksi + feedbackform
-- 015929862; 4; 5; 2024-04-09; Git konffausta, frontend muutoksia, jotta toimii backendin kanssa, testien korjailua, Pari koodausta
-- 015929862; 4; 5; 2024-04-10; Loppudemon suunnittelua, palaute toiminnon loppuun hiominen
-- 015929862; 4; 1; 2024-04-16; CI debuggausta ja asiakastapaamiseen valmistautumista
-- 015929862; 4; 5; 2024-04-17; Loppudemon suunnittelua, asiakastapaaminen, retro ja sprintplanning
-- 015929862; 4; 5; 2024-04-18; Loppudemon kuvailua, yhden ainesosan respetien generointi featuren teko + uusi app iconi
+- 015929862; 4; 4; 2024-03-14; Koodin refaktorointia testejä varten.
+- 015929862; 4; 5; 2024-03-25; Testejä kuntoon.
+- 015929862; 5; 5; 2024-03-27; Asiakastapaaminen, sprintplanning, retro ja Frontend CI aloitus
+- 015929862; 5; 3; 2024-04-04; CI jatkuu
+- 015929862; 5; 3; 2024-04-05; CI + merge palaveri tunin kanssa
+- 015929862; 5; 5; 2024-04-08; CI valmiiksi + feedbackform
+- 015929862; 5; 5; 2024-04-09; Git konffausta, frontend muutoksia, jotta toimii backendin kanssa, testien korjailua, Pari koodausta
+- 015929862; 5; 5; 2024-04-10; Loppudemon suunnittelua, palaute toiminnon loppuun hiominen
+- 015929862; 5; 1; 2024-04-16; CI debuggausta ja asiakastapaamiseen valmistautumista
+- 015929862; 6; 5; 2024-04-17; Loppudemon suunnittelua, asiakastapaaminen, retro ja sprintplanning
+- 015929862; 6; 5; 2024-04-18; Loppudemon kuvailua, yhden ainesosan respetien generointi featuren teko + uusi app iconi
+- 015929862; 6; 5; 2024-04-19; yhden ainesosan reseptin generointi form valmis
 
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
