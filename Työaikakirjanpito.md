@@ -258,49 +258,56 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 0; 5; 2024-01-16; backlogien suunnittelu, konfigurointi, käytänteistä sopiminen, taustatutkimus
 - ; 0; 4; 2024-01-18; taustatutkimus (Docker, prompt engineering), formatointia
 - ; 0; 3; 2024-01-22; agenda asiakastapaamiseen ja muuta valmistautumista, taustatutkimista
+=16h
 
 - ; 1; 4; 2024-01-23; asiakastapaaminen, retro, user taskit, koodiin tutustumista/koodaamista, asennusohjeet
 - ; 1; 3; 2024-01-27; taustatutkimusta (fine-tuning, prompt engineering)
 - ; 1; 3; 2024-01-28; taustatutkimusta 
-
+=10h
 - ; 1; 3; 2024-01-29; koodiin tutustumista
 - ; 1; 4; 2024-01-30; koodiin ja testeihin tutustumista, aloitettu tietokantojen luominen + tietokantayhteys
 - ; 1; 5.5; 2024-01-31; UI-paja, UIn suunnittelua, aikasempaan kitsain projektin koodiin tutustumista
 - ; 1; 2; 2024-02-1; juteltiin projektiin suunnasta, säädin koneen kanssa
 - ; 1; 2; 2024-02-4; Open food facts ja Flutteriin perehtymistä
+=16.5
 
 - ; 1; 7; 2024-02-5; tehtiin agenda, juteltiin tulevasta asiakaspalaverista, mietittiin lisää projektin suuntaa, säädin koneeni kanssa, säädin flutterin ja muiden sen tarvitsemien asennettavien kanssa, ruokailu, lisää aikaisempaan kitsain projektiin tutustumista
 - ; 3; 2; 2024-02-7; osallistuin docker-koulutukseen, tutustuin mitä retrossa ja asiakastapaamisessa käytiin + sprintin backlogiin
 - ; 3; 5; 2024-02-8; tutustuin kubernetekseen, sain flutter devaukseen tarvittavat jutut toimimaan ja asennettua, avasin ja testailin aikaisempaa sovellusta, keskusteltiin lisää sovelluksesta ja asiakastapaamisesta, ruokailu, daily scrum.
+=14h
 
 - ; 3; 6.5; 2024-02-12; säätämistä emulaattorin ja flutterin kanssa, alustettiin resepti-välilehti sovellukseen, ruokailu
 - ; 3; 5.5; 2024-02-14; ruokailu + daily, reseptitabin alustaminen, tutkimusta, rajapintaa yhteydenoton aloitus
 - ; 3; 5.5; 2024-02-15; jatkoin rajapinnan kutsumista ja reseptivälilehteä, tutustuin koodiin, konsultointi
 - ; 3; 0.5; 2024-02-15; debuggaus, viestittely
+=18h
 - ; 3; 4; 2024-02-19; daily, yritin saada testejä toimimaan, ruokailu, change-toiminnon aloitus
 - ; 3; 6; 2024-02-21; daily, change-toiminnon jatkaminen, ruokailu, emulaattorin kanssa säätäminen
 - ; 3; 5; 2024-02-22; asiakastapaaminen, retro, taskien ja demovideon suunnittelua, ruokailu
-
+=15h
 - ; 4; 5; 2024-02-26; debuggaus, frontendin parantelua, daily
-- ; 4; 6,5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
+- ; 4; 6.5; 2024-02-27; välidemon suunnittelu, change-funktion tutkimista
 - ; 4; 1; 2024-02-29; välidemon diat ja vähän välidemon suunnittelua
 - ; 4; 4; 2024-03-01; välidemotilaisuus ja aloitin vertaisarviointia
 - ; 4; 1; 2024-03-02; vertaisarviointi loppuun
+=17.5
 - ; 4; 4.5; 2024-03-12; yleistä keskustelua autentikoinnista, promptista, toteutuksesta, sekalaista, jaettiin user storyja taskeihin ja alustettiin agenda
 - ; 4; 6; 2024-03-13; asiakastapaamiseen valmistautumista, UI-muutoksia, muuta korjailua + koodin siistimistä
-
+=10.5
 - ; 4; 5.5; 2024-03-18; rate limitin korjaus ja testit, yritin tehdä google taskin muuttamistoimintoa, ruokailu, tutustuin mitä käytiin retrossa ja asiakastapaamisessa, tutustuin koodiin ja vähän miten taskit toimii
 - ; 4; 5; 2024-03-19; prompt engineering + testailua, daily, debuggausta
 - ; 4; 5; 2024-03-20; parikoodaten tasks editoinnin/poistamisen synkkausta
+=15.5
 - ; 4; 3.5; 2024-03-25; help page, ruokailu, säädin merge konfliktin kanssa
 - ; 4; 2; 2024-03-26; manuaalista testailua, asiakastapaamiseen valmistautumista
 - ; 5; 7; 2024-03-27; asiakastapaaminen, ruokailu, retro, sprint planning/review, monet reseptit -storyn aloittaminen + muuta säätöä
-
+=12.5
 - ; 5; 6.5; 2024-04-9; user task: käyttäjä voi muokata reseptejä
 - ; 5; 5.5; 2024-04-10; edit-funktio, demon suunnittelua, ruokailu, daily
 - ; 5; 2; 2024-04-11; debuggaus
+=14h
 
-yht 107h
+yht 159.5 
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
