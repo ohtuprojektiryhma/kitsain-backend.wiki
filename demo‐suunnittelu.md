@@ -86,5 +86,5 @@ Mitä ollaan opittu? 1min
 
 _Käsikirjoitus:_
 
-**Mitä opimme? projektia tehdessä opimme miten tärkeää ryhmätyö on. Flutterin ja dartin avulla saatiin luotua aika käyttäjäystävällisen sovellus. asiakastapaamiset opettivat meille paljon työskentelystä asiakkaan kanssa. pääsimme kokeilemaan uusia teknologioita, mikä valmisti tuleviin haasteisiin. tutustuminen kielimallien maailmaan ja niiden promptaaminen avasi uusia ovia sovelluksemme kehitykselle, erityisesti reseptien generoinnissa. Kiitos, että seurasitte projektiamme! Olemme innoissamme siitä, mitä kaikkea olemme oppineet ja miten voimme hyödyntää näitä taitoja tulevaisuudessa.**
+**Mitä opimme? projektia tehdessä opimme miten tärkeää ryhmätyö on. Flutterin ja dartin avulla saatiin luotua käyttäjäystävällinen sovellus. asiakastapaamiset opettivat meille paljon työskentelystä asiakkaan kanssa. pääsimme kokeilemaan uusia teknologioita, mikä valmistaa tuleviin haasteisiin. tutustuminen kielimallien maailmaan ja niiden promptaaminen avasi uusia ovia sovelluksemme kehitykselle, erityisesti reseptien generoinnissa. Kiitos, että seurasitte projektiamme! Olemme innoissamme siitä, mitä kaikkea olemme oppineet ja miten voimme hyödyntää näitä taitoja tulevaisuudessa.**
 
