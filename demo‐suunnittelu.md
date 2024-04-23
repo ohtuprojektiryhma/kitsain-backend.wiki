@@ -82,3 +82,7 @@ kuvaaja: Santeri, Iris
 Mitä ollaan opittu? 1min
 - ryhmätyö, flutter, dart, autenttista asiakastapaamiskokemusta, uuden teknologian kanssa työskentely, ja kielimalleihin paremmin tutustuminen, promptaaminen jne, samoja kun jo välidemossa.
 
+_Käsikirjoitus:_
+
+**Nyt kun projektimme on paketissa, haluamme jakaa teille muutaman poiminnan siitä, mitä matkan varrella opimme. Projekti vahvisti käsitystämme ryhmätyön voimasta. Yhdessä oppimamme Flutterin ja Dartin salat auttoivat meitä luomaan käyttäjäystävällisen sovelluksen nopeammin kuin uskoimmekaan. Autenttiset asiakastapaamiset opettivat meille paljon. Samalla pääsimme kokeilemaan uusimpia teknologioita, mikä avarsi näkemyksiämme ja valmisti tuleviin haasteisiin. Sukeltaminen kielimallien maailmaan ja niiden promptaaminen avasi uusia ovia sovelluksemme kehitykselle, erityisesti reseptien generoinnissa. Kiitos, että seurasitte projektiamme! Olemme innoissamme siitä, mitä kaikkea olemme oppineet ja miten voimme hyödyntää näitä taitoja tulevaisuudessa.**
+
