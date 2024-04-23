@@ -211,6 +211,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 6; 4; 2024-04-18; Reseptien estimoinnin lisääminen backendiin, loppudemon suunnittelua ja kuvausta
 
+015263036; 6; 5; 2024-04-23; Loppudemon materiaalien valmistelu, ja loppudemon editointia Oodissa
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
