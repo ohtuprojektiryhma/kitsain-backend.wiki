@@ -309,8 +309,10 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - ; 5; 5.5; 2024-04-10; edit-funktio, demon suunnittelua, ruokailu, daily
 - ; 5; 2; 2024-04-11; debuggaus
 =14h
-
-yht 159.5 
+välissä kipeenä
+- ; 6; 2; 2024-04-23; tutustuin asiakastapaamisen muistiinpanoihin, retroon, backlogiin, committehin kun olin kipee välissä
+- ; 6; 3; 2024-04-24; loppudemon tekoa
+yht 164.5 
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
