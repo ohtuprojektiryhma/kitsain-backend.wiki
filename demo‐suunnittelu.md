@@ -35,11 +35,13 @@ _Käsikirjoitus:_
 
 _Käsikirjoitus:_
 
-**Katsotaan seuraavaksi minkä teknologioden avulla Kitsain sovellus on rakennettu.**
+**Katsotaan seuraavaksi mitä teknologioita projektissa on käytetty.**
 
-**Tuni:n 2023 Ohtuprojektin myötä luotiin Kitsain-sovelluksen MVP-version käyttäen Flutteria, ja olemme jatkaneet sen kehittämistä yhteistyössä Tuni:n vuoden 2024 Ohtuprojektin tiimin kanssa. Tähän alkuperäiseen sovellukseen lisäsimme reseptin generointi toiminnon, ja Tuni:n 2024 tiimi some feedin. Sovelluksemme, joka on rakennettu Flutterilla, kommunikoi Pythonilla ja Flask-kirjastolla toteutetun backend-palvelimemme kanssa sekä yhdistyy Google Tasksin API:in. Tämä mahdollistaa ostoslistojen, ruokakomeron sisällön ja reseptien synkronoinnin suoraan käyttäjän Google Tasks -sovellukseen, mikä tekee sovelluksestamme entistä käyttäjäystävällisemmän.**
+**Projektin on aloittanut Tampereen yliopiston opiskelijat vuonna 2023 ja olemme nyt jatkaneet sen kehittämistä yhteistyössä Tampereen yliopiston tämän vuoden opiskelijoiden kanssa.
 
-**Backendimme, joka on toteutettu Pythonilla ja Flaskilla, mahdollistaa kommunikoinnin OpenAI:n API:n kanssa. Tämä API antaa pääsyn laajaan kielimalliin, jota hyödynnämme reseptien automaattisessa luomisessa. Backend-palvelintamme isännöimme RedHatin OpenShift-alustalla.**
+Sovelluksemme, joka on rakennettu Flutterilla ja Dartilla, kommunikoi Pythonilla ja Flask-kirjastolla toteutetun backend-palvelimen kanssa sekä yhdistyy Google Tasksin APIin. Tämä mahdollistaa ostoslistojen, ruokakomeron sisällön ja reseptien synkronoinnin käyttäjän Google Tasks -sovellukseen.**
+
+**Backend mahdollistaa kommunikoinnin OpenAI:n API:n kanssa. Tämän APIn kautta saadaan yhteys laajaan kielimalliin, jota hyödynnämme reseptien automaattisessa luomisessa. Backend-palvelinta hostaamme RedHatin OpenShift-alustalla.**
 
 ### Käyttöskenaariot (~5 min ja 2 käyttöskenaariota)
 
