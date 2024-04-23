@@ -18,7 +18,7 @@
 
 _Käsikirjoitus:_
 
-**Tervetuloa tutustumaan Kitsain-sovellukseen, älykkääseen keittiökumppaniisi, joka auttaa sinua vähentämään ruokahävikkiä, hallinnoimaan ruokakomeroasi ja suosittelemalla inspiroivia reseptejä sen sisällön perusteella.**
+**Tervetuloa tutustumaan Kitsain-sovellukseen, älykkääseen keittiökumppaniisi, joka auttaa sinua vähentämään ruokahävikkiä, hallinnoimaan ruokakomeroasi suosittelemalla inspiroivia reseptejä sen sisällön perusteella.**
 
 **Ruokahävikki on globaali ongelma, joka vaikuttaa niin ympäristöömme kuin talouteemmekin. Kitsain on suunniteltu torjumaan tätä ongelmaa tarjoamalla helppokäyttöisiä työkaluja ruokavarastosi tehokkaaseen hallintaan ja hyödyntämiseen.**
 
