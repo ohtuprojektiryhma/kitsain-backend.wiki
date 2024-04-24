@@ -255,6 +255,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 6; 5; 2024-04-17; Loppudemon suunnittelua, asiakastapaaminen, retro ja sprintplanning
 - 015929862; 6; 5; 2024-04-18; Loppudemon kuvailua, yhden ainesosan respetien generointi featuren teko + uusi app iconi
 - 015929862; 6; 5; 2024-04-19; yhden ainesosan reseptin generointi form valmis
+- 015929862; 6; 4; 2024-04-23; loppudemon editointia
+- 015929862; 6; 5; 2024-04-24; loppudemon viimeistelyä
 
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
