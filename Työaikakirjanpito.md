@@ -377,3 +377,4 @@ yht 164.5
 - 015328378; 6; 1.5; 2024-04-18; debuggausta, ruokailu
 
 - 015328378; 6; 3; 2024-04-23; loppudemon tekoa oodissa
+- 015328378; 6; 3; 2024-04-24; loppudemon tekoa oodissa
