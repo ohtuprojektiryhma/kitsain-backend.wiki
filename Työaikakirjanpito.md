@@ -259,6 +259,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 6; 5; 2024-04-19; yhden ainesosan reseptin generointi form valmis
 - 015929862; 6; 4; 2024-04-23; loppudemon editointia
 - 015929862; 6; 5; 2024-04-24; loppudemon viimeistelyä
+- 015929862; 6; 2; 2024-04-25; Bugin korjailua
 
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
