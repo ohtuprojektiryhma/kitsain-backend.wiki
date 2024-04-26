@@ -317,6 +317,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 välissä kipeenä
 - ; 6; 2; 2024-04-23; tutustuin asiakastapaamisen muistiinpanoihin, retroon, backlogiin, committehin kun olin kipee välissä
 - ; 6; 3; 2024-04-24; loppudemon tekoa
+- ; 6; 2; 2024-04-26; jatkoin committeihin jne tutustumista, ruokailu
 yht 164.5 
 
 ### Atte
