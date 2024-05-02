@@ -336,52 +336,52 @@ yht 164.5
 - 015328379; 1; 4.5; 2024-02-01; flutteriin perehtymistä, postgresql ihmettelyä
 - 015328379; 1; 2.5; 2024-02-02; flutteriin ja dartiin perehtymistä
 
-- 015328378; 1; 3; 2024-02-05; lisää postgresql ihmettelyä, frontendin kehitystä
-- 015328378; 1; 6; 2024-02-06; frontendin saattaminen demokuntoon, jatkokehityskeskustelua, openshiftiin tutustumista
-- 015328378; 1; 3; 2024-02-07; asiakastapaaminen, retro
-- 015328378; 2; 3; 2024-02-07; flutteriin perehtymistä, dockerin opettelua
+- 015328379; 1; 3; 2024-02-05; lisää postgresql ihmettelyä, frontendin kehitystä
+- 015328379; 1; 6; 2024-02-06; frontendin saattaminen demokuntoon, jatkokehityskeskustelua, openshiftiin tutustumista
+- 015328379; 1; 3; 2024-02-07; asiakastapaaminen, retro
+- 015328379; 2; 3; 2024-02-07; flutteriin perehtymistä, dockerin opettelua
 
-- 015328378; 2; 3; 2024-02-12; flutter-debuggausta
-- 015328378; 2; 6; 2024-02-13; flutter-debuggausta, fine tuningiin perehtymistä
-- 015328378; 2; 6; 2024-02-14; käyttiksen asentamista, flutter-säätöä
+- 015328379; 2; 3; 2024-02-12; flutter-debuggausta
+- 015328379; 2; 6; 2024-02-13; flutter-debuggausta, fine tuningiin perehtymistä
+- 015328379; 2; 6; 2024-02-14; käyttiksen asentamista, flutter-säätöä
 
-- 015328378; 2; 3; 2024-02-19; sovellukseen perehtymistä, flutter-tutoriaalin tekoa
-- 015328378; 2; 6; 2024-02-20; fronttiin perehtymistä, reseptikorttien muokkausta
-- 015328378; 2; 2.5; 2024-02-21; finetuningia ja sen testailua, asiakastapaamisen suunnittelua
-- 015328378; 2; 3; 2024-02-22; asiakastapaaminen, retro
-- 015328378; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
+- 015328379; 2; 3; 2024-02-19; sovellukseen perehtymistä, flutter-tutoriaalin tekoa
+- 015328379; 2; 6; 2024-02-20; fronttiin perehtymistä, reseptikorttien muokkausta
+- 015328379; 2; 2.5; 2024-02-21; finetuningia ja sen testailua, asiakastapaamisen suunnittelua
+- 015328379; 2; 3; 2024-02-22; asiakastapaaminen, retro
+- 015328379; 3; 0.5; 2024-02-22; esimerkkidemon katselua, taskien suunnittelua
 
-- 015328378; 3; 3; 2024-02-26; frontendin debuggailua
-- 015328378; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
-- 015328378; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä
-- 015328378; 3; 3.5; 2024-03-01; välidemo, lounas
+- 015328379; 3; 3; 2024-02-26; frontendin debuggailua
+- 015328379; 3; 4.5; 2024-02-27; change-toiminnallisuuden tutkimista, demon kässärin suunnittelua
+- 015328379; 3; 4.5; 2024-02-28; request limiterin säätöä, itse- ja vertaisarvioinnin tekemistä
+- 015328379; 3; 3.5; 2024-03-01; välidemo, lounas
 
-- 015328378; 3; 5; 2024-03-13; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
-- 015328378; 3; 1.5; 2024-03-14; asiakastapaaminen, retro
-- 015328378; 4; 2; 2024-03-14; taskien suunnittelua, google tasksiin perehtymistä
-- 015328378; 4; 5; 2024-03-15; pantry itemeiden synkkaaminen google tasksiin aloittelu
+- 015328379; 3; 5; 2024-03-13; dart-dokumentaation kirjoittelua, yleistä debuggailua, demoiluun valmistautumista
+- 015328379; 3; 1.5; 2024-03-14; asiakastapaaminen, retro
+- 015328379; 4; 2; 2024-03-14; taskien suunnittelua, google tasksiin perehtymistä
+- 015328379; 4; 5; 2024-03-15; pantry itemeiden synkkaaminen google tasksiin aloittelu
 
-- 015328378; 4; 3; 2024-03-18; pantry itemeiden synkkaamista google tasksiin
-- 015328378; 4; 3; 2024-03-19; daily, startup-kurssin itseopiskelua, koodin esittelyä
-- 015328378; 4; 6; 2024-03-20; google tasks synkkauksen jatkamista
-- 015328378; 4; 3; 2024-03-21; edit toiminnallisuuden fiksailua
+- 015328379; 4; 3; 2024-03-18; pantry itemeiden synkkaamista google tasksiin
+- 015328379; 4; 3; 2024-03-19; daily, startup-kurssin itseopiskelua, koodin esittelyä
+- 015328379; 4; 6; 2024-03-20; google tasks synkkauksen jatkamista
+- 015328379; 4; 3; 2024-03-21; edit toiminnallisuuden fiksailua
 
-- 015328378; 4; 2.5; 2024-03-26; loppuhiomista demoa varten, dokumentaation kirjoittelua
-- 015328378; 4; 3; 2024-03-27; asiakastapaaminen, retro
-- 015328378; 5; 4; 2024-03-27; sprint planning, raaka-aineiden määrien lisäämisen toteuttamista frontendiin ja google taskseihin
-- 015328378; 5; 2.5; 2024-04-04; amount-valuen hiomista
-- 015328378; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua
+- 015328379; 4; 2.5; 2024-03-26; loppuhiomista demoa varten, dokumentaation kirjoittelua
+- 015328379; 4; 3; 2024-03-27; asiakastapaaminen, retro
+- 015328379; 5; 4; 2024-03-27; sprint planning, raaka-aineiden määrien lisäämisen toteuttamista frontendiin ja google taskseihin
+- 015328379; 5; 2.5; 2024-04-04; amount-valuen hiomista
+- 015328379; 5; 3; 2024-04-05; tasks-synkkaamisessa jumittelua
 
-- 015328378; 5; 4; 2024-04-08; tasks-synkkaamisen parantelua
-- 015328378; 5; 6; 2024-04-10; tasks-synkkaamisen parantelua
-- 015328378; 5; 4; 2024-04-11; tasks-synkkaamisen parantelua, promptin hiomista
+- 015328379; 5; 4; 2024-04-08; tasks-synkkaamisen parantelua
+- 015328379; 5; 6; 2024-04-10; tasks-synkkaamisen parantelua
+- 015328379; 5; 4; 2024-04-11; tasks-synkkaamisen parantelua, promptin hiomista
 
-- 015328378; 5; 2.5; 2024-04-17; asiakastapaaminen, retro
-- 015328378; 6; 5; 2024-04-17; sprint planning, azure-palaverin suunnittelu, azure-palaveri
-- 015328378; 6; 1.5; 2024-04-18; debuggausta, ruokailu
+- 015328379; 5; 2.5; 2024-04-17; asiakastapaaminen, retro
+- 015328379; 6; 5; 2024-04-17; sprint planning, azure-palaverin suunnittelu, azure-palaveri
+- 015328379; 6; 1.5; 2024-04-18; debuggausta, ruokailu
 
-- 015328378; 6; 3; 2024-04-23; loppudemon tekoa oodissa
-- 015328378; 6; 3; 2024-04-24; loppudemon tekoa oodissa
+- 015328379; 6; 3; 2024-04-23; loppudemon tekoa oodissa
+- 015328379; 6; 3; 2024-04-24; loppudemon tekoa oodissa
 
-- 015328378; 6; 1.5; 2024-04-29; asiakastapaaminen ja ruokailu
-- 015328378; 6; 2; 2024-05-02; itse- ja vertaisarviointi
+- 015328379; 6; 1.5; 2024-04-29; asiakastapaaminen ja ruokailu
+- 015328379; 6; 2; 2024-05-02; itse- ja vertaisarviointi
