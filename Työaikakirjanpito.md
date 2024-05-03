@@ -391,3 +391,4 @@ yht 164.5
 
 - 015328379; 6; 1.5; 2024-04-29; asiakastapaaminen ja ruokailu
 - 015328379; 6; 2; 2024-05-02; itse- ja vertaisarviointi
+- 015328379; 6; 3.5; 2024-05-03; loppudemo ja ruokailu
