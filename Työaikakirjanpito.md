@@ -217,6 +217,8 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 
 015263036; 6; 1.5; 2024-04-29; Asiakastapaaminen ja business lunch
 
+015263036; 6; 3; 2024-05-03; Loppudemotilaisuus
+
 ### Kasper
 - 015929862; 0; 3.5; 2024-01-15; alkutapaaminen
 - 015929862; 0; 1; 2024-01-16; tutkimusta
