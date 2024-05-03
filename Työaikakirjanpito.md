@@ -331,7 +331,8 @@ välissä kipeenä
 - ; 6; 2; 2024-04-23; tutustuin asiakastapaamisen muistiinpanoihin, retroon, backlogiin, committehin kun olin kipee välissä
 - ; 6; 3; 2024-04-24; loppudemon tekoa
 - ; 6; 2; 2024-04-26; jatkoin committeihin jne tutustumista, ruokailu
-yht 164.5 
+
+- ; 6; 5.5; 2024-05-03; loppudemo, ruokailu, vertaisarviointi
 
 ### Atte
 - 015328379; 0; 4; 2024-01-15; alkutapaaminen + sairaana 16.-21.1.
