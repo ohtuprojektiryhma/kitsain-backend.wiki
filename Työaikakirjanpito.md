@@ -122,6 +122,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015072926; 6; 6; 2024-04-25; Azuren tutkiminen, ostossivun toimintojen korjauksen mietiskely. Tekeminen jäi vähemmälle tällä viikolla rannekivun vuoksi.
 - 015072926; 6; 1.5; 2024-04-29; Asiakastapaaminen.
 - 015072926; 6; 6; 2024-04-30; Yritin kokeilla korjata ostoslistaa, toimiva korjaus olisi vaatinut liikaa refaktorointia näin kurssin viimeisinä päivinä.
+- 015072926; 6; 4; 2024-05-03; Loppudemo, vertaisarviointi.
 
 ### Santeri
 015263036; 0; 3.5; 2024-01-15; alkutapaaminen
