@@ -262,6 +262,10 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015929862; 6; 4; 2024-04-23; loppudemon editointia
 - 015929862; 6; 5; 2024-04-24; loppudemon viimeistelyä
 - 015929862; 6; 2; 2024-04-25; Bugin korjailua
+- 015929862; 6; 3; 2024-04-29; Asiakastapaaminen + ruokailu
+- 015929862; 6; 3; 2024-04-30; Loppudemon viimeiset hionnat
+- 015929862; 6; 2; 2024-05-02; Reseptien laadun tarkistamista
+- 015929862; 6; 5; 2024-05-03; Loppudemot + vertaisarvioinnin teko
 
 ### I
 - ; 0; 4; 2024-01-15; alkutapaaminen
