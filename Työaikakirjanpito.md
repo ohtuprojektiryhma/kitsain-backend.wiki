@@ -78,7 +78,9 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 015476991; 5; 4; 2024-04-11; Fixannu bugeja, kun luodaan uusi pantry item kategoria ei ole pakollinen ja sen default arvon muutos, promptin parannuksen yritystä
 - 015476991; 5; 1.5; 2024-04-16; CI:n korjaus ja muiden bugien tarkastelua ja fixausta
 - 015476991; 5; 2; 2024-04-17; Asiakaspalaveri, retro
-- 015476991; 6; 4; 2024-04-17; Sprint planning, Azuren tutkimista, Azure palaveri
+- 015476991; 6; 5; 2024-04-17; Sprint planning, Azuren tutkimista, Azure palaveri
+- 015072926; 6; 1.5; 2024-04-29; Asiakastapaaminen
+- 015476991; 7; 3; 2024-05-03; Loppudemo
 
 
 
