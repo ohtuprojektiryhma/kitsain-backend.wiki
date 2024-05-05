@@ -34,6 +34,7 @@ Formaatti: opiskelijanumero; sprinttinumero; tuntimäärä; päivämäärä (yyy
 - 5; 1; 2024-04-08; CI:n debuggaus
 - 5; 7; 2024-04-10; ostoslistan korjailua, sovelluksen ulkoasun hiontaa
 - 6; 3; 2024-05-03; loppudemo
+- 6; 1; 2024-05-05; vertaisarviointi
 
 ### Eero
 - 015476991; 0; 3.5; 2024-01-15; alkutapaaminen
